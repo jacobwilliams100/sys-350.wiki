@@ -22,3 +22,16 @@ Restart + Use F11 to boot into USB
 
 ![image](https://github.com/user-attachments/assets/4f24737c-36e0-4596-835e-c798d69b7920)
 
+![image](https://github.com/user-attachments/assets/04adb526-f55f-4d32-b08c-1937594e6bd6)
+
+![image](https://github.com/user-attachments/assets/e0ce8ddf-bcb4-4742-9a11-f7270368e5eb)
+
+![image](https://github.com/user-attachments/assets/abf1072c-0f06-4c80-9469-921fd33b7e48)
+
+![image](https://github.com/user-attachments/assets/f2f85146-6be0-4184-8a61-01aa0bef3402)
+
+![image](https://github.com/user-attachments/assets/2b78bb87-da7b-433b-b13c-9b1e15d2691f)
+
+![image](https://github.com/user-attachments/assets/1f2665bc-1b57-4f4e-a2a1-5d3906243ed7)
+
+
