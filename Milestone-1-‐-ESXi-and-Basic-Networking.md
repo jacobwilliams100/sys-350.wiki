@@ -34,4 +34,20 @@ Restart + Use F11 to boot into USB
 
 ![image](https://github.com/user-attachments/assets/1f2665bc-1b57-4f4e-a2a1-5d3906243ed7)
 
+![image](https://github.com/user-attachments/assets/430e9958-b0d7-422c-8912-d678a38a380a)
 
+![image](https://github.com/user-attachments/assets/749fd8ff-936f-407a-9b1e-cfcf308a6e07)
+
+**Deliverable 1: Access VSphere via web**
+
+![image](https://github.com/user-attachments/assets/cf673bc8-5672-4ca4-89d3-1631d3b981f1)
+
+![image](https://github.com/user-attachments/assets/65975801-2218-414b-a100-51af29477d8b)
+
+![image](https://github.com/user-attachments/assets/e52a9a5d-8b6f-4c81-af78-37c13a9d72e0)
+
+![image](https://github.com/user-attachments/assets/95e9bbbd-b612-4799-aedb-3daa2ea18978)
+
+Open datastore browser and create a new "isos" directory
+
+![image](https://github.com/user-attachments/assets/afaff542-b24d-4693-b9d1-d5d1518ec5de)
