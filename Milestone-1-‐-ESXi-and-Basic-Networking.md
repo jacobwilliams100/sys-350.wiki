@@ -51,3 +51,11 @@ Restart + Use F11 to boot into USB
 Open datastore browser and create a new "isos" directory
 
 ![image](https://github.com/user-attachments/assets/afaff542-b24d-4693-b9d1-d5d1518ec5de)
+
+Upload the .isos for Xubuntu and pfsense to the isos folder
+
+![image](https://github.com/user-attachments/assets/6f2e17bf-f9de-4a4c-9596-52c73c0dc89e)
+
+Default settings, no uplink necessary
+
+![image](https://github.com/user-attachments/assets/50179f0b-efa3-469e-953f-37f1a16d7d60)
