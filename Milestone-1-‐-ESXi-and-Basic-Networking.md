@@ -59,3 +59,10 @@ Upload the .isos for Xubuntu and pfsense to the isos folder
 Default settings, no uplink necessary
 
 ![image](https://github.com/user-attachments/assets/50179f0b-efa3-469e-953f-37f1a16d7d60)
+
+![image](https://github.com/user-attachments/assets/c4260684-7ad5-4811-abfd-a9b62ecd74ae)
+
+![image](https://github.com/user-attachments/assets/2bef2965-07ea-4afc-b36d-eb67dd9515b7)
+
+![image](https://github.com/user-attachments/assets/be51bf83-e48e-417d-a826-e9195ceffbdd)
+
