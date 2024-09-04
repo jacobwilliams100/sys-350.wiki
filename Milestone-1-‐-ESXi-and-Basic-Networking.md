@@ -64,5 +64,20 @@ Default settings, no uplink necessary
 
 ![image](https://github.com/user-attachments/assets/2bef2965-07ea-4afc-b36d-eb67dd9515b7)
 
-![image](https://github.com/user-attachments/assets/be51bf83-e48e-417d-a826-e9195ceffbdd)
+![image](https://github.com/user-attachments/assets/b9adc269-5d31-45b4-ad58-3c80f4d90347)
 
+![image](https://github.com/user-attachments/assets/04717ccf-fd4e-494c-b7ee-c23bb53aa68a)
+
+![image](https://github.com/user-attachments/assets/b6eb4b1d-85ec-4288-8de8-0c849856965d)
+
+![image](https://github.com/user-attachments/assets/0f446135-c3f0-461d-89d2-6e56bab070b8)
+
+![image](https://github.com/user-attachments/assets/13fa6874-7871-40c5-b636-86174847dba2)
+
+![image](https://github.com/user-attachments/assets/2d007864-0b1c-4f57-8fb9-4a3f393a1c12)
+
+![image](https://github.com/user-attachments/assets/82a5edad-82e7-4d6e-8f67-aed9d5e81bc2)
+
+![image](https://github.com/user-attachments/assets/39739648-065c-40e7-bc9e-1058f60b922e)
+
+![image](https://github.com/user-attachments/assets/7beffd6a-22ff-401b-9b14-be94d4dc2ec6)
