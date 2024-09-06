@@ -81,9 +81,13 @@ Default settings, no uplink necessary
 ![image](https://github.com/user-attachments/assets/39739648-065c-40e7-bc9e-1058f60b922e)
 
 You only need to worry about options 1 and 2 for now.
+
 Turn off IPV6 and DHCP, we don't need them for now.
+
 em0/vx0 is WAN (external), IP address is on class assignment sheet, don't forget /24 on end for 255.255.255.0 subnet
+
 gateway is 192.168.3.250
+
 em1/vx1 is LAN (internal), IP address should be 10.0.17.2/24
 
 ![image](https://github.com/user-attachments/assets/7beffd6a-22ff-401b-9b14-be94d4dc2ec6)
