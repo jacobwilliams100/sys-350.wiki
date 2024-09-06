@@ -1,4 +1,10 @@
+First, make sure your baremetal unit is on, and ethernet is plugged into the IPMI port. This is necessary for access.
+
+Access the SuperMicro management GUI via web browser using your assigned IPMI address. Your login credentials should have been emailed to you.
+
 ![image](https://github.com/user-attachments/assets/cb20d5cd-3149-4a86-a06e-bf29ba997e7e)
+
+Make sure a bootable ESXI USB is plugged into your server's USB port, then access the unit's CLI under Remote Control->iKVM/HTML5
 
 ![image](https://github.com/user-attachments/assets/2cff24ed-52dd-4191-bd4c-a5bfc77be394)
 
