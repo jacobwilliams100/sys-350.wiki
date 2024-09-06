@@ -187,3 +187,9 @@ password: pfsense
 Change the password for good measure
 
 ![image](https://github.com/user-attachments/assets/495f1a28-a53a-40cd-84a4-c17fcc013a57)
+
+We will use the pfsense setup wizard to finish configuring this 
+
+![image](https://github.com/user-attachments/assets/79e386d6-8c58-4c68-8401-23e3f5bfcf37)
+
+
