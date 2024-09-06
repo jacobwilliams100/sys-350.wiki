@@ -78,11 +78,15 @@ Upload the .isos for Xubuntu and pfsense to the isos folder
 
 ![image](https://github.com/user-attachments/assets/6f2e17bf-f9de-4a4c-9596-52c73c0dc89e)
 
+Now we will create a vswitch called 350-internal.
+
 Default settings, no uplink necessary
 
 ![image](https://github.com/user-attachments/assets/50179f0b-efa3-469e-953f-37f1a16d7d60)
 
 ![image](https://github.com/user-attachments/assets/c4260684-7ad5-4811-abfd-a9b62ecd74ae)
+
+# pfSense Firewall
 
 ![image](https://github.com/user-attachments/assets/2bef2965-07ea-4afc-b36d-eb67dd9515b7)
 
