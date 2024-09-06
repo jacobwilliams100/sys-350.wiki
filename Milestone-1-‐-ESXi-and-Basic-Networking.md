@@ -96,4 +96,6 @@ Default settings, no uplink necessary
 
 ![image](https://github.com/user-attachments/assets/6e32e723-1be1-4ded-9a49-4b74d312c32d)
 
+Make a generic account
+
 ![image](https://github.com/user-attachments/assets/3cddf30d-085c-4646-9779-98a68da40425)
