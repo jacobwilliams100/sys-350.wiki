@@ -192,4 +192,23 @@ We will use the pfsense setup wizard to finish configuring this
 
 ![image](https://github.com/user-attachments/assets/79e386d6-8c58-4c68-8401-23e3f5bfcf37)
 
+Page 1 settings:
+
+Hostname: pfX, where X is your super number
+
+Domain: yourname.local
+
+Primary DNS Server: 1.1.1.1
+
+![image](https://github.com/user-attachments/assets/4cbc53d9-e2c7-412e-83f5-aff3408954dc)
+
+Uncheck Unblock RFC1918 Private Networks (page 4)
+
+![image](https://github.com/user-attachments/assets/90f9ea82-0089-462d-9244-e4c926e2d0b3)
+
+Everything else default.
+
+![image](https://github.com/user-attachments/assets/277cb21f-3a08-4c14-8faa-31e396d7787e)
+
+
 
