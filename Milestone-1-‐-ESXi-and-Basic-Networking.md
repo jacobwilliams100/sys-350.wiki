@@ -80,19 +80,39 @@ Default settings, no uplink necessary
 
 ![image](https://github.com/user-attachments/assets/39739648-065c-40e7-bc9e-1058f60b922e)
 
+You only need to worry about options 1 and 2 for now.
+Turn off IPV6 and DHCP, we don't need them for now.
+em0/vx0 is WAN (external), IP address is on class assignment sheet, don't forget /24 on end for 255.255.255.0 subnet
+gateway is 192.168.3.250
+em1/vx1 is LAN (internal), IP address should be 10.0.17.2/24
+
 ![image](https://github.com/user-attachments/assets/7beffd6a-22ff-401b-9b14-be94d4dc2ec6)
 
 ![image](https://github.com/user-attachments/assets/5b901ebf-de8e-446a-a758-45a8523dd059)
+
+Now take a snapshot for good measure!
 
 ![image](https://github.com/user-attachments/assets/4497a9b9-0955-4fe3-8c7e-f6cd7bb4d580)
 
 # mgmt1
 
+Similar steps to pfsense VM, except it is Ubuntu-based this time.
+
 ![image](https://github.com/user-attachments/assets/9ebb225d-1f61-48f1-a022-251fc7dbf4c2)
+
+Specs:
+- 2 CPUS
+- 5GB RAM
+- 30GB storage (thin provisioned)
+- Place on "VM Network" for now
 
 ![image](https://github.com/user-attachments/assets/cd723283-c8b3-4337-b5ee-445662851be2)
 
+For Boot Device, choose the Xubuntu iso from the isos folder of the datastore.
+
 ![image](https://github.com/user-attachments/assets/5437f890-1728-4734-b579-ffbb7bb50f00)
+
+Make sure to enable minimal installation.
 
 ![image](https://github.com/user-attachments/assets/6e32e723-1be1-4ded-9a49-4b74d312c32d)
 
