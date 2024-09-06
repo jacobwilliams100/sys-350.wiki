@@ -149,3 +149,17 @@ Make sure to enable minimal installation.
 Make a generic account
 
 ![image](https://github.com/user-attachments/assets/3cddf30d-085c-4646-9779-98a68da40425)
+
+When installation is complete, restart but don't forget to remove the virtual installation media
+
+![image](https://github.com/user-attachments/assets/b95512cf-0f9e-4212-947b-6b7e0c9c64f0)
+
+Now is a good time to grab an initial snapshot
+
+![image](https://github.com/user-attachments/assets/9b7ee7ad-b97e-464f-87a2-b81879b05032)
+
+Now move xubuntu from VM Network to 350-internal
+
+![image](https://github.com/user-attachments/assets/1b1ce295-2c25-4a8b-995e-42e93a8b6736)
+
+
