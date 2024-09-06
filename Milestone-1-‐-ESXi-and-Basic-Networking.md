@@ -56,9 +56,15 @@ Configure your static IP (ESXi tab on assingment sheet) and DNS (192.168.4.4, 19
 
 **Deliverable 1: Access VSphere via web**
 
+Now that installation is complete, we can access the server via VMWare ESXi Host Client.
+
+The username will be "root" if you used the default, use the password you entered earlier.
+
 ![image](https://github.com/user-attachments/assets/cf673bc8-5672-4ca4-89d3-1631d3b981f1)
 
 ![image](https://github.com/user-attachments/assets/65975801-2218-414b-a100-51af29477d8b)
+
+Rename the datastores to the format "datastoreX-superY" where X is the datastore number and Y is your super#.
 
 ![image](https://github.com/user-attachments/assets/e52a9a5d-8b6f-4c81-af78-37c13a9d72e0)
 
