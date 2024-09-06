@@ -162,4 +162,28 @@ Now move xubuntu from VM Network to 350-internal
 
 ![image](https://github.com/user-attachments/assets/1b1ce295-2c25-4a8b-995e-42e93a8b6736)
 
+Go into Xubuntu and configure the following network settings:
 
+- IP Address of 10.0.17.100/24
+
+- Gateway is 10.0.17.2 (this is fw01)
+
+- DNS is 1.1.1.1
+
+You should be able to ping 10.0.17.2
+
+![image](https://github.com/user-attachments/assets/450d0d03-5257-4ae0-9235-bb6c2cdf0e30)
+
+# Wrapping up pfsense
+
+Still within Xubuntu, open firefox and navigate to 10.0.17.2 and log in with default credentials
+
+username: admin
+
+password: pfsense
+
+![image](https://github.com/user-attachments/assets/add0abe3-827d-425d-a0e0-5e05694d703d)
+
+Change the password for good measure
+
+![image](https://github.com/user-attachments/assets/495f1a28-a53a-40cd-84a4-c17fcc013a57)
