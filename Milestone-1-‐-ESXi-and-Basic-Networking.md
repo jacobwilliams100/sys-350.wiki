@@ -93,3 +93,7 @@ Default settings, no uplink necessary
 ![image](https://github.com/user-attachments/assets/cd723283-c8b3-4337-b5ee-445662851be2)
 
 ![image](https://github.com/user-attachments/assets/5437f890-1728-4734-b579-ffbb7bb50f00)
+
+![image](https://github.com/user-attachments/assets/6e32e723-1be1-4ded-9a49-4b74d312c32d)
+
+![image](https://github.com/user-attachments/assets/3cddf30d-085c-4646-9779-98a68da40425)
