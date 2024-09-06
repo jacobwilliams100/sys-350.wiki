@@ -81,3 +81,14 @@ Default settings, no uplink necessary
 ![image](https://github.com/user-attachments/assets/39739648-065c-40e7-bc9e-1058f60b922e)
 
 ![image](https://github.com/user-attachments/assets/7beffd6a-22ff-401b-9b14-be94d4dc2ec6)
+
+![image](https://github.com/user-attachments/assets/5b901ebf-de8e-446a-a758-45a8523dd059)
+
+![image](https://github.com/user-attachments/assets/4497a9b9-0955-4fe3-8c7e-f6cd7bb4d580)
+
+# mgmt1
+
+![image](https://github.com/user-attachments/assets/9ebb225d-1f61-48f1-a022-251fc7dbf4c2)
+
+![image](https://github.com/user-attachments/assets/cd723283-c8b3-4337-b5ee-445662851be2)
+
