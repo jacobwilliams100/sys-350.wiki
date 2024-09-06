@@ -16,15 +16,21 @@ Restart + Use F11 to boot into USB
 
 ![image](https://github.com/user-attachments/assets/8c935ba0-0e23-46b3-b69b-152376324663)
 
+Installation is fairly intuitive. 
+
 ![image](https://github.com/user-attachments/assets/5d38dfe4-0b3e-4c78-872a-019ce0fe3a99)
 
 ![image](https://github.com/user-attachments/assets/2e85efa0-64af-4874-a0fb-d2d132574152)
 
 ![image](https://github.com/user-attachments/assets/cdca848d-3710-4de4-8978-fb869dbe5308)
 
+Install on the smallest drive if you have multiple.
+
 ![image](https://github.com/user-attachments/assets/fdd240f5-9ffb-41de-892d-d0586672118c)
 
 ![image](https://github.com/user-attachments/assets/bd8c964d-90c8-4a91-b2a6-161432bf09b3)
+
+Don't forget your password! It will be irrecoverable and you will have to start over!
 
 ![image](https://github.com/user-attachments/assets/4f24737c-36e0-4596-835e-c798d69b7920)
 
