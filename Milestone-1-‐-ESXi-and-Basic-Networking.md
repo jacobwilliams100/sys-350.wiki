@@ -38,6 +38,8 @@ Don't forget your password! It will be irrecoverable and you will have to start 
 
 ![image](https://github.com/user-attachments/assets/e0ce8ddf-bcb4-4742-9a11-f7270368e5eb)
 
+Like the warning says, take the bootable USB out before you reboot into your new installation!
+
 ![image](https://github.com/user-attachments/assets/abf1072c-0f06-4c80-9469-921fd33b7e48)
 
 ![image](https://github.com/user-attachments/assets/f2f85146-6be0-4184-8a61-01aa0bef3402)
