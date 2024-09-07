@@ -46,11 +46,11 @@ Like the warning says, take the bootable USB out before you reboot into your new
 
 ![image](https://github.com/user-attachments/assets/f2f85146-6be0-4184-8a61-01aa0bef3402)
 
-![image](https://github.com/user-attachments/assets/2b78bb87-da7b-433b-b13c-9b1e15d2691f)
+![image](https://github.com/user-attachments/assets/c058d7ae-a3fe-49ff-a20a-441125d7d653)
 
 Configure your static IP (ESXi tab on assingment sheet) and DNS (192.168.4.4, 192.168.4.5) and default gateway (192.168.3.250) and DNS suffix (cyber.local)
 
-![image](https://github.com/user-attachments/assets/1f2665bc-1b57-4f4e-a2a1-5d3906243ed7)
+![image](https://github.com/user-attachments/assets/5beb33b5-9328-4b02-b9e9-e053a3b60d94)
 
 ![image](https://github.com/user-attachments/assets/430e9958-b0d7-422c-8912-d678a38a380a)
 
