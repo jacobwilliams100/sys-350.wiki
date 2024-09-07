@@ -92,7 +92,7 @@ Add associated Port Group
 
 ![image](https://github.com/user-attachments/assets/c4260684-7ad5-4811-abfd-a9b62ecd74ae)
 
-# pfSense Firewall
+# pfSense Firewall (part 1)
 
 We will create a new VM for this
 
@@ -114,7 +114,7 @@ Needs EXSi 6.5 and FreeBSD 64-Bit
 
 ![image](https://github.com/user-attachments/assets/b6eb4b1d-85ec-4288-8de8-0c849856965d)
 
-You should be able to start installation.
+You should be able to start installation. Defaults are fine.
 
 ![image](https://github.com/user-attachments/assets/0f446135-c3f0-461d-89d2-6e56bab070b8)
 
@@ -144,7 +144,9 @@ Now take a snapshot for good measure!
 
 ![image](https://github.com/user-attachments/assets/4497a9b9-0955-4fe3-8c7e-f6cd7bb4d580)
 
-# mgmt1
+We will come back to this after we set up mgmt1.
+
+# LAN Management Workstation (mgmt1)
 
 Similar steps to pfsense VM, except it is Ubuntu-based this time.
 
