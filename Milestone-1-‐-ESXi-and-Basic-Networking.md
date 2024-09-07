@@ -150,6 +150,8 @@ We will come back to this after we set up mgmt1.
 
 Similar steps to pfsense VM, except it is Ubuntu-based this time.
 
+NOTE: I accidentally named this "ubuntu" initially. It should be called mgmt1. It doesn't really matter but for the sake of consistency, this should be named mgmt1.
+
 ![image](https://github.com/user-attachments/assets/9ebb225d-1f61-48f1-a022-251fc7dbf4c2)
 
 Specs:
@@ -172,6 +174,8 @@ Make a generic account
 
 ![image](https://github.com/user-attachments/assets/3cddf30d-085c-4646-9779-98a68da40425)
 
+Installation might take a while (20-30m in my experience) so feel free to work on something else for a bit.
+
 When installation is complete, restart but don't forget to remove the virtual installation media
 
 ![image](https://github.com/user-attachments/assets/b95512cf-0f9e-4212-947b-6b7e0c9c64f0)
@@ -184,7 +188,7 @@ Now move xubuntu from VM Network to 350-internal
 
 ![image](https://github.com/user-attachments/assets/1b1ce295-2c25-4a8b-995e-42e93a8b6736)
 
-Go into Xubuntu and configure the following network settings:
+Go into Xubuntu and configure the following network settings using CLI or GUI:
 
 - IP Address of 10.0.17.100/24
 
@@ -192,13 +196,13 @@ Go into Xubuntu and configure the following network settings:
 
 - DNS is 1.1.1.1
 
-You should be able to ping 10.0.17.2
+You should be able to ping 10.0.17.2 as well as the internet.
 
 ![image](https://github.com/user-attachments/assets/450d0d03-5257-4ae0-9235-bb6c2cdf0e30)
 
-# Wrapping up pfsense
+# pfSense Firewall (part 2)
 
-Still within Xubuntu, open firefox and navigate to 10.0.17.2 and log in with default credentials
+Still within fw01/Xubuntu, open firefox and navigate to 10.0.17.2 and log in with default credentials
 
 username: admin
 
