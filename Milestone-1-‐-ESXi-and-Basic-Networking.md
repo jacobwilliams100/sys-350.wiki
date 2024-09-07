@@ -1,4 +1,4 @@
-#ESXi Installation and Setup
+# ESXi Installation and Setup
 
 First, make sure your baremetal unit is on, and ethernet is plugged into the IPMI port. This is necessary for access.
 
