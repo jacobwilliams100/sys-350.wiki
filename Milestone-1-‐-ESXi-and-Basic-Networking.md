@@ -112,9 +112,9 @@ Needs EXSi 6.5 and FreeBSD 64-Bit
 
 ![image](https://github.com/user-attachments/assets/04717ccf-fd4e-494c-b7ee-c23bb53aa68a)
 
-You should be able to start installation.
-
 ![image](https://github.com/user-attachments/assets/b6eb4b1d-85ec-4288-8de8-0c849856965d)
+
+You should be able to start installation.
 
 ![image](https://github.com/user-attachments/assets/0f446135-c3f0-461d-89d2-6e56bab070b8)
 
