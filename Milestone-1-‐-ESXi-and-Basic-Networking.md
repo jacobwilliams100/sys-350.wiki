@@ -88,6 +88,8 @@ Default settings, no uplink necessary
 
 ![image](https://github.com/user-attachments/assets/50179f0b-efa3-469e-953f-37f1a16d7d60)
 
+Add associated Port Group
+
 ![image](https://github.com/user-attachments/assets/c4260684-7ad5-4811-abfd-a9b62ecd74ae)
 
 # pfSense Firewall
