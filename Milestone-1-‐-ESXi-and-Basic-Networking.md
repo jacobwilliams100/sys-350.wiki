@@ -1,3 +1,5 @@
+#ESXi Installation and Setup
+
 First, make sure your baremetal unit is on, and ethernet is plugged into the IPMI port. This is necessary for access.
 
 Access the SuperMicro management GUI via web browser using your assigned IPMI address. Your login credentials should have been emailed to you.
