@@ -60,7 +60,9 @@ Configure your static IP (ESXi tab on assingment sheet) and DNS (192.168.4.4, 19
 
 ![image](https://github.com/user-attachments/assets/0f523cdc-371b-476d-b8c6-5a14f59b63be)
 
-Restart + Test network to make sure its working.
+Restart and Test management network to make sure its working.
+
+![image](https://github.com/user-attachments/assets/367aa21f-1712-4d30-a3ad-db0867150ccd)
 
 Now that installation is complete, we can access the server via VMWare ESXi Host Client.
 
