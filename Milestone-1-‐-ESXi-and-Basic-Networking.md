@@ -94,11 +94,25 @@ Add associated Port Group
 
 # pfSense Firewall
 
+We will create a new VM for this
+
 ![image](https://github.com/user-attachments/assets/2bef2965-07ea-4afc-b36d-eb67dd9515b7)
+
+Needs EXSi 6.5 and FreeBSD 64-Bit
 
 ![image](https://github.com/user-attachments/assets/b9adc269-5d31-45b4-ad58-3c80f4d90347)
 
+- 2GB RAM
+
+- 8 GB Storage (THIN!)
+
+- 2 NICS (VM Network and 350-Internal)
+
+- For CD/DVD Choose Datastore ISO File and pick the pfSense ISO from the isos folder in the datastore.
+
 ![image](https://github.com/user-attachments/assets/04717ccf-fd4e-494c-b7ee-c23bb53aa68a)
+
+You should be able to start installation.
 
 ![image](https://github.com/user-attachments/assets/b6eb4b1d-85ec-4288-8de8-0c849856965d)
 
