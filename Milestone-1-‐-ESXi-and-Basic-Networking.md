@@ -214,15 +214,24 @@ Everything else default.
 
 ## Deliverable 1: Screenshot showing successful login to your ESXi host with IP in screenshot (address bar)
 
+![image](https://github.com/user-attachments/assets/6c8fcdc2-cbb2-4ae4-80b3-afcbeb4b122b)
+
 ## Deliverable 2: Screenshot showing your two datastores, where the second one has a directory of two iso files
+
+(only one datastore because only one phsycal storage installed on super19)
+
+![image](https://github.com/user-attachments/assets/3f196901-479b-483f-a824-85b709e9fc7b)
 
 ## Deliverable 3: Screenshot showing your virtual switch and associated port group
 
+![image](https://github.com/user-attachments/assets/c999420f-f454-41f2-848a-2c1bebb8ed85)
+
+![image](https://github.com/user-attachments/assets/8fa070c0-a9a8-4b79-90e8-d0f539a78824)
+
 ## Deliverable 4: Screenshot from your mgmt1 box showing your 10.0.17.0/24 address as well as your successful ping to an internet host
+
+![image](https://github.com/user-attachments/assets/cef0b0d4-da55-4d3c-8b2c-a1bc8d49dcc6)
 
 ## Reflection:
 
-This lab was kind of tough but I figured everything out in the end. I did not encounter any massive issues, but I encountered smaller ones at basically every step. I was able to solve them all by asking my classmates and instructor for help, or by doing simple web searches. I am entering this course un familiar with the subject matter, so I made some very simple mistakes like not realizing the IPMI port was separate from the NICs, and not knowing the difference between the ESXi web client and the vSphere web client. However, I felt confident  configuring the systems I was familiar with, such as pfSense and Xubuntu, where I encountered comparatively fewer issues. For me, this assignment was a crash course in working with baremetal server hardware and ESXi; I learned so much from doing it, and I feel more confident going into the next Milestone.
-
-
-
+This lab was kind of tough but I figured everything out in the end. I did not encounter any massive issues, but I encountered smaller ones at basically every step. I was able to solve them all by asking my classmates and instructor for help, or by doing simple web searches. I am entering this course un familiar with the subject matter, so I made some very simple mistakes like not realizing the IPMI port was separate from the NICs, and not knowing the difference between the ESXi web client and the vSphere web client. However, I felt confident  configuring the systems I was familiar with, such as pfSense and Xubuntu, where I encountered comparatively fewer issues. For me, this assignment was a crash course in working with baremetal server hardware, ESXi and VSphere; I learned so much from doing it, and I feel more confident going into the next Milestone.
