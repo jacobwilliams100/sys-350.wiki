@@ -1,3 +1,5 @@
+# VM Setup
+
 Add WinServer 2019 iso to the isos folder on your datastore. It will be located on the Cyber Share X Drive.
 
 ![image](https://github.com/user-attachments/assets/f849d673-3726-4881-9d3d-1bfa6ce967ae)
@@ -23,4 +25,6 @@ Run the installation normally
 make sure to select standard, desktop experience
 
 ![image](https://github.com/user-attachments/assets/139c5913-d437-4a94-88b9-b5e375cdf38f)
+
+# Installing SSH
 
