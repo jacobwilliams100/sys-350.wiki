@@ -26,5 +26,45 @@ make sure to select standard, desktop experience
 
 ![image](https://github.com/user-attachments/assets/139c5913-d437-4a94-88b9-b5e375cdf38f)
 
-# Installing SSH
+Download updates
+
+![image](https://github.com/user-attachments/assets/73310403-a3ae-43db-b6d4-fa8293fcd2bc)
+
+![image](https://github.com/user-attachments/assets/826108bd-cb26-448e-8451-2e0689f6a243)
+
+
+### Installing SSH
+
+```wget https://raw.githubusercontent.com/gmcyber/480share/master/ssh-prep.ps1```
+
+```Unblock-File .\windows-prep.ps1```
+
+```.\windows-prep.ps1```
+
+### Install VMWare Tools
+
+![image](https://github.com/user-attachments/assets/813d5967-f93e-40a1-989f-4e42415dc7a7)
+
+![image](https://github.com/user-attachments/assets/db972a62-9fd2-4ef3-b823-ab085a51aee4)
+
+Once you do this, turn the system off and change the network adapter to 350-internal, and start back up
+
+![image](https://github.com/user-attachments/assets/ffc905a2-3f01-495e-ba26-29070855095b)
+
+Take a new snapshot called "Base"
+
+![image](https://github.com/user-attachments/assets/b36959d4-ba37-4c03-b76f-20c5c0b6f5f5)
+
+IP settings:
+
+![image](https://github.com/user-attachments/assets/c4b17c1c-1af3-4612-a695-3db00f31d932)
+
+Setting hostname:
+
+![image](https://github.com/user-attachments/assets/83d831eb-41de-4f7b-9ebe-0f19999cdb72)
+
+Installing Active Directory and setting up forest:
+
+![image](https://github.com/user-attachments/assets/045796fe-9bb4-4bd5-90e0-d19bb23aedec)
+
 
