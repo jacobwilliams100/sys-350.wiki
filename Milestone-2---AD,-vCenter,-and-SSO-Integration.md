@@ -67,4 +67,18 @@ Installing Active Directory and setting up forest:
 
 ![image](https://github.com/user-attachments/assets/045796fe-9bb4-4bd5-90e0-d19bb23aedec)
 
+New Named Domain Admin
 
+![image](https://github.com/user-attachments/assets/8392890f-2dfb-479d-85c3-a97b360b2816)
+
+DNS
+
+Setting up records
+
+![image](https://github.com/user-attachments/assets/c9f03d22-856f-45a6-8277-d72b50c6fd23)
+
+Deliverable 1: Testing from mgmt1
+
+![image](https://github.com/user-attachments/assets/a281018f-13de-46fd-b387-b85ebd63741d)
+
+Success!
