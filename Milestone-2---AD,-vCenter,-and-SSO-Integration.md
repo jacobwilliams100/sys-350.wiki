@@ -157,6 +157,30 @@ We are going to join the AD Domain
 
 ![image](https://github.com/user-attachments/assets/8ac39e4d-7673-4b08-b877-a4240ce8945f)
 
+Note: I had a LOT of difficulty with this stage. If you get errors...
+
+-Make sure the timing is synced up on DC, EXSI, and vcenter
+
+-Add a DNS Record to vcenter
+
+![image](https://github.com/user-attachments/assets/f9a1a90b-dfb2-49c9-997e-08676ebeb408)
+
 ![image](https://github.com/user-attachments/assets/a67a51fa-8070-41fe-8f36-45cedc2145e4)
 
 ![image](https://github.com/user-attachments/assets/81b4df2c-a369-4972-bf81-0656a7e04812)
+
+Now reboot vcenter
+
+![image](https://github.com/user-attachments/assets/8512186d-95d8-4baa-88af-2babc33e7eab)
+
+It will be inaccessible for a bit
+
+![image](https://github.com/user-attachments/assets/58ff7198-d968-4a97-bb5c-2b4fe8d18060)
+
+Add Domain Admins from the AD Domain as Administrators
+
+![image](https://github.com/user-attachments/assets/3d169683-7e3c-44ac-a267-63cb413c8d54)
+
+You should now be able to log in as named domain admin.
+
+![image](https://github.com/user-attachments/assets/74f88455-cbcd-4f07-b7de-ba20509bf5f3)
