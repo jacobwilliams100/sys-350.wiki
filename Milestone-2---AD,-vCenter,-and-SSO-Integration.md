@@ -82,3 +82,10 @@ Deliverable 1: Testing from mgmt1
 ![image](https://github.com/user-attachments/assets/a281018f-13de-46fd-b387-b85ebd63741d)
 
 Success!
+
+# VCenter Installation
+
+Change mgmt1's DNS to 10.0.17.4 (DC1)
+
+![image](https://github.com/user-attachments/assets/fe8d0b39-1411-4337-a737-d2f61930eb17)
+
