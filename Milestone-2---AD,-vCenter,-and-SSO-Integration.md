@@ -91,5 +91,12 @@ Add search domain too.
 
 ![image](https://github.com/user-attachments/assets/9db4abe8-8f6e-4cb6-a332-7eab9f36e1bf)
 
+And add a DN
+
 Mount the VSCA ISO as MGMT1's optical drive
 
+![image](https://github.com/user-attachments/assets/46c33608-89cc-4d14-865b-9ee20f32ac20)
+
+Navigate to and run the installer
+
+![image](https://github.com/user-attachments/assets/c617afbc-36a2-47a4-8630-4ee0de270eb3)
