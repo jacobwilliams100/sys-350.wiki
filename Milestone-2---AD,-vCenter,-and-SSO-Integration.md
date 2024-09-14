@@ -150,3 +150,13 @@ Wait for it to turn on and the list will populate
 ![image](https://github.com/user-attachments/assets/788f7b64-a132-4f2c-a30d-2e08b8d00752)
 
 ![image](https://github.com/user-attachments/assets/0cde9fa0-0107-46de-b00b-bae357cd22a7)
+
+# SSO Integration
+
+We are going to join the AD Domain
+
+![image](https://github.com/user-attachments/assets/8ac39e4d-7673-4b08-b877-a4240ce8945f)
+
+![image](https://github.com/user-attachments/assets/a67a51fa-8070-41fe-8f36-45cedc2145e4)
+
+![image](https://github.com/user-attachments/assets/81b4df2c-a369-4972-bf81-0656a7e04812)
