@@ -87,5 +87,9 @@ Success!
 
 Change mgmt1's DNS to 10.0.17.4 (DC1)
 
-![image](https://github.com/user-attachments/assets/fe8d0b39-1411-4337-a737-d2f61930eb17)
+Add search domain too.
+
+![image](https://github.com/user-attachments/assets/9db4abe8-8f6e-4cb6-a332-7eab9f36e1bf)
+
+Mount the VSCA ISO as MGMT1's optical drive
 
