@@ -129,3 +129,6 @@ Once again, it will take some loading.
 
 ![image](https://github.com/user-attachments/assets/7efd2c10-7241-458c-9126-57d6ffdb07d5)
 
+After logging in, create new data center
+
+![image](https://github.com/user-attachments/assets/6b1ff4d1-a119-4717-801a-2eefb72b1dbc)
