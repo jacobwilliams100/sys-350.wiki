@@ -132,3 +132,21 @@ Once again, it will take some loading.
 After logging in, create new data center
 
 ![image](https://github.com/user-attachments/assets/6b1ff4d1-a119-4717-801a-2eefb72b1dbc)
+
+Now add a host to the datacenter
+
+![image](https://github.com/user-attachments/assets/38add464-f628-43ee-a8ab-7df0f6f541ae)
+
+![image](https://github.com/user-attachments/assets/2d1f86bc-8926-41f3-8204-1671c6eb1c43)
+
+![image](https://github.com/user-attachments/assets/b8183453-e645-43cb-ac56-7f1f3a61ae96)
+
+Wait for it to turn on and the list will populate
+
+![image](https://github.com/user-attachments/assets/faa75bef-dca8-4873-a60d-6214e50d3a32)
+
+### Licensing
+
+![image](https://github.com/user-attachments/assets/788f7b64-a132-4f2c-a30d-2e08b8d00752)
+
+![image](https://github.com/user-attachments/assets/0cde9fa0-0107-46de-b00b-bae357cd22a7)
