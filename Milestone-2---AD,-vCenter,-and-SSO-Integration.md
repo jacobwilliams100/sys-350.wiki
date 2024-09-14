@@ -120,3 +120,7 @@ IP Settings:
 Let it load. will take some time.
 
 ![image](https://github.com/user-attachments/assets/03dd6d89-8c8d-428b-bf62-c9fde9a77e53)
+
+![image](https://github.com/user-attachments/assets/31aee1aa-21ca-4be4-b711-11b355606416)
+
+Once again, it will take some loading.
