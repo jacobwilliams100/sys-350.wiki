@@ -99,4 +99,24 @@ Mount the VSCA ISO as MGMT1's optical drive
 
 Navigate to and run the installer
 
+![image](https://github.com/user-attachments/assets/add13b98-6d98-46d6-9e81-ecd8489385cb)
+
 ![image](https://github.com/user-attachments/assets/c617afbc-36a2-47a4-8630-4ee0de270eb3)
+
+![image](https://github.com/user-attachments/assets/a40bebfc-c2d1-4712-9876-a748797dffac)
+
+![image](https://github.com/user-attachments/assets/3b9a00bc-6554-4d87-ac77-e71a554d3b84)
+
+![image](https://github.com/user-attachments/assets/47394ee8-2827-499a-bd82-b572df6fa8a5)
+
+IMPORTANT: Enable Thin Disk Mode
+
+![image](https://github.com/user-attachments/assets/ec928620-b84f-408f-b385-2ca5b63e6552)
+
+IP Settings:
+
+![image](https://github.com/user-attachments/assets/b9ef6797-9d9c-49ca-ab53-1c7e8e51005d)
+
+Let it load. will take some time.
+
+![image](https://github.com/user-attachments/assets/03dd6d89-8c8d-428b-bf62-c9fde9a77e53)
