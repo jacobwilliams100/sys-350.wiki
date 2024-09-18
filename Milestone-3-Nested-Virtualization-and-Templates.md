@@ -21,3 +21,16 @@ Using the same menu, make sure they autostart in this order:
 ![image](https://github.com/user-attachments/assets/395aff1c-a0a1-45d3-882a-b51c4439f8eb)
 
 # ESXi Virtual Appliances
+
+Go on mgmt1 and download ```Nested_ESXi8_0u3_Appliance_Template_v1_ova-dl.zip to the datastore``` from the class fileserver (http://192.168.3.132)
+
+![{3F9BBE25-368B-4154-A41A-D8FE72F9C37C}](https://github.com/user-attachments/assets/e5be7c03-741b-4c02-a88d-a650fc5cab0a)
+
+and unzip it
+
+![{DEB6AD43-2F5B-40C0-A642-E8F203D8FAFB}](https://github.com/user-attachments/assets/1c722d84-8979-4e39-b1fb-91c8fcfa67cf)
+
+Now deploy the OVF template to vcenter
+
+![{1DF09A5D-F930-4A15-8923-A6B981F17EB8}](https://github.com/user-attachments/assets/54f693e6-25e6-4dcd-b9aa-8bac064ad974)
+
