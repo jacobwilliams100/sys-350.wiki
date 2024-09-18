@@ -34,3 +34,14 @@ Now deploy the OVF template to vcenter
 
 ![{1DF09A5D-F930-4A15-8923-A6B981F17EB8}](https://github.com/user-attachments/assets/54f693e6-25e6-4dcd-b9aa-8bac064ad974)
 
+Under storage: make sure you select thin provision
+
+![{2A72027C-0135-460B-9D2C-8C33A4AE48F0}](https://github.com/user-attachments/assets/cb6113ec-cc28-4067-a0f3-bf7adda45fd9)
+
+Select 350-internal network and assign network settings
+
+![{FBCF1A2C-B5E2-4042-85EC-3D3CFE91E569}](https://github.com/user-attachments/assets/c484d2ea-e54b-4a58-9d57-c9224cc6b760)
+
+![{749529C2-DA2A-439C-ADF6-91CFAD900694}](https://github.com/user-attachments/assets/d874f2f8-984b-4196-a084-ff08f37aa512)
+
+and repeat for nested2&3 !
