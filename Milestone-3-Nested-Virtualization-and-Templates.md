@@ -45,3 +45,20 @@ Select 350-internal network and assign network settings
 ![{749529C2-DA2A-439C-ADF6-91CFAD900694}](https://github.com/user-attachments/assets/d874f2f8-984b-4196-a084-ff08f37aa512)
 
 and repeat for nested2&3 !
+
+![image](https://github.com/user-attachments/assets/bbd10732-eb5d-4d5d-a89d-9798237ce5e3)
+
+### 350-internal adjustment on ESXi
+
+Back on ESXi: Go to networking->350-internal->Edit Settings, turn Promiscuous mode and Fordged transmits to ```Accept```
+
+![image](https://github.com/user-attachments/assets/62def1bc-8b51-48e6-b895-02b5b6606743)
+
+### Back on vSphere...
+
+Power on nested1-3
+
+
+
+
+
