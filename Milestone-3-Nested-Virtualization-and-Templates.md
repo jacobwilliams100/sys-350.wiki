@@ -1,4 +1,6 @@
-# Adding DNS Records for nested1-3 to DC1
+#Part 1: Nested Virtualization
+
+## Adding DNS Records for nested1-3 to DC1
 
 ![{D1D31695-B156-4D08-ACEB-DD2776AAEBCD}](https://github.com/user-attachments/assets/770ceedf-f700-4af6-a481-1d7e218fc46c)
 
@@ -20,7 +22,7 @@ Using the same menu, make sure they autostart in this order:
 
 ![image](https://github.com/user-attachments/assets/395aff1c-a0a1-45d3-882a-b51c4439f8eb)
 
-# ESXi Virtual Appliances
+## ESXi Virtual Appliances
 
 Go on mgmt1 and download ```Nested_ESXi8_0u3_Appliance_Template_v1_ova-dl.zip to the datastore``` from the class fileserver (http://192.168.3.132)
 
@@ -82,3 +84,16 @@ No need to turn lockdown on
 
 Repeat for nested2&3
 
+# Part 2: Templates
+
+## Configure DHCP on 350-Internal
+
+Can use AD or pfsense but I will use pfsense because I do not like working with AD.
+
+![image](https://github.com/user-attachments/assets/d65457d3-7251-4d6d-ae44-f1833b8148e5)
+
+![image](https://github.com/user-attachments/assets/7907db11-0ede-49fe-8125-390bf6c6912b)
+
+## New VM for Templating
+
+We will use ****lubuntu,**** another lightened version of Ubuntu
