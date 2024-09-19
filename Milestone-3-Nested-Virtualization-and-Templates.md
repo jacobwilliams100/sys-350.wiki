@@ -97,3 +97,97 @@ Can use AD or pfsense but I will use pfsense because I do not like working with 
 ## New VM for Templating
 
 We will use ****lubuntu,**** another lightened version of Ubuntu
+
+Downloading...
+
+![image](https://github.com/user-attachments/assets/d25431ac-211d-4e55-9c30-f711604456dd)
+
+Upload to datastore
+
+![image](https://github.com/user-attachments/assets/e18f8589-dda6-4582-9592-96abdfbc0125)
+
+Creating VM
+
+![image](https://github.com/user-attachments/assets/ec7a599b-4fae-48b1-8257-1b235521fc3c)
+
+![image](https://github.com/user-attachments/assets/7f9cb9bc-f0de-4a42-9033-9b359b9590db)
+
+![image](https://github.com/user-attachments/assets/19c26558-65dc-4506-9952-e82b131d081c)
+
+![image](https://github.com/user-attachments/assets/88f38487-0155-4525-94c5-1c8a5d6fdff3)
+
+4GB ram, 60GB storage, connect to 350-internal and use lubuntu ISO as optical drive
+
+![image](https://github.com/user-attachments/assets/46467560-48cd-444b-8801-f0f1be72ea32)
+
+Power on, standard installation, make deployer user
+
+![image](https://github.com/user-attachments/assets/385845b2-3c94-40fc-8391-69634390c9ba)
+
+Once set up and logged in, see if you have DHCP address
+
+![image](https://github.com/user-attachments/assets/f0930b89-ab09-4120-8fd6-7fbce3ca1060)
+
+Install VMware Tools
+
+![image](https://github.com/user-attachments/assets/1b61d35b-ab89-4699-9832-9619c64712c3)
+
+Install Perl
+
+![image](https://github.com/user-attachments/assets/c8b69ebd-df8f-4420-b2b0-a037433d2c6d)
+
+and shut it down.
+
+![image](https://github.com/user-attachments/assets/7ea30094-15b3-44ec-ab5b-969a0f5b27dd)
+
+## Conversion of VM to a template
+
+Rclick Ubuntu->Template->Convert to Template
+
+![image](https://github.com/user-attachments/assets/2c38927f-4734-4353-a92c-0c7b1b1ae86c)
+
+### Customization Specification
+
+Go to left bar->Policies and Profiles->VM Customization Specifications and click "New"
+
+![image](https://github.com/user-attachments/assets/f5fa1cca-c937-4132-8298-b2ce8e8ff623)
+
+![image](https://github.com/user-attachments/assets/55ba8c0d-b759-4565-b329-86a0ee328082)
+
+Now we will create a VM from this template.
+
+Create a new VM, from template (select Ubuntu) and check "Customize the operating system"
+
+![image](https://github.com/user-attachments/assets/c5365a44-2236-46a8-baa4-f536d1dbcb9c)
+
+![image](https://github.com/user-attachments/assets/1b634ebb-f3ee-4560-88ee-76757f455c2a)
+
+![image](https://github.com/user-attachments/assets/d6c9ffb4-33ee-4b69-b3ac-38c4fd78c93e)
+
+Find the task in the task console by clicking "More Tasks" at the bottom of the screen.
+
+![image](https://github.com/user-attachments/assets/0a1232db-8d52-4d69-9e92-88691275acae)
+
+## Repeating the process with Rocky Linux
+
+(mostly the same steps)
+
+Download ISO
+
+![image](https://github.com/user-attachments/assets/9740f99b-b910-40b1-97fc-846df211b060)
+
+Upload ISO
+
+![image](https://github.com/user-attachments/assets/21e68c66-976f-4726-804b-8708eac7c69a)
+
+Create VM
+
+![image](https://github.com/user-attachments/assets/533afd78-cfeb-49dd-b5fb-d35b25a57ab0)
+
+Startup and go through installation, making "deployer use", installing vmware tools and perl, testing DNS, then shut down.
+
+![image](https://github.com/user-attachments/assets/8eb17702-3800-4c0e-8705-683d2f8654e7)
+
+![image](https://github.com/user-attachments/assets/f2970bca-569c-4628-b672-f790f515f998)
+
+![image](https://github.com/user-attachments/assets/94cce75f-d132-4471-83f3-0c3696ce9419)
