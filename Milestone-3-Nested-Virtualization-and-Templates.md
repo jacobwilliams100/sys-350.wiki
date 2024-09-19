@@ -211,3 +211,10 @@ Make new Rocky VM Rock-01-jake from Template and Specification
 Custom hostname + IPV4 address
 
 ![image](https://github.com/user-attachments/assets/f1ad2a69-961c-4527-a6b9-58396b1fa60c)
+
+Clone successful
+
+![image](https://github.com/user-attachments/assets/9587be5c-95be-4743-95f0-c5a2631352a2)
+
+![image](https://github.com/user-attachments/assets/8bbc2470-81c7-4761-8b53-1c0c655dd265)
+
