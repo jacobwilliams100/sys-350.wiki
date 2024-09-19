@@ -218,6 +218,23 @@ Clone successful
 
 ![image](https://github.com/user-attachments/assets/8bbc2470-81c7-4761-8b53-1c0c655dd265)
 
+# Deliverables
+
+## Deliverable 1: Provide a screenshot showing the A records for nested 1-3
+![image](https://github.com/user-attachments/assets/05e4e24c-c041-41d6-9918-94d5afa1de52)
+
+## Deliverable 2: Provide a screenshot that shows your 4 hypervisors
+![image](https://github.com/user-attachments/assets/0bc68538-6198-4cbf-83c1-3063ce3e9574)
+
+## Deliverable 3: Find the Cloning Task in the vCenter Task Console and provide a screenshot.
+![image](https://github.com/user-attachments/assets/c6e963ce-de7e-4c22-a109-795cd38a3eee)
+
+## Deliverable 4: Create another VM and Custom specification for Rocky 8.  Deploy the template with a custom IP address.  Provide a screenshot of both the cloning task as seen in Deliverable 3.  As well as a screenshot of the VMs powered on IP address that should match the one entered during New VM Creation.
+
+![image](https://github.com/user-attachments/assets/b26fcc00-084e-453a-9bc2-dee8dc6871f0)
+![image](https://github.com/user-attachments/assets/a27b4146-d079-4fca-a4e6-9fa861a4dc43)
+![image](https://github.com/user-attachments/assets/07286200-b572-4876-907c-29b341675c4d)
+
 # Reflection
 
 This lab was actually pretty painless. The stable foundation I built over the last two labs made this pretty simple and straightforward. The instructions were detailed and very easy to follow with minimal troubleshooting and outside research. I had to look up just a few things, like finding out how to access certain functions of vSphere. I ran into some minor issues with DHCP on pfSense but it was simply because I forgot to save my configuration. I also ran into some unexpected trouble with the very last step. My Rocky VM was not deploying properly from the template. It took me a while to figure out that I didn't start and enable vmware tools before making the template. So I just remade the template from scratch with a fresh Rocky VM. I feel confident going into the next lab.
