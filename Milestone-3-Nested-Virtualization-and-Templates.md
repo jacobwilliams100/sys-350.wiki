@@ -196,6 +196,8 @@ Startup and go through installation, making "deployer use", installing vmware to
 
 ![image](https://github.com/user-attachments/assets/5bf88d2e-e38d-4df7-b249-f417b1668a7d)
 
+![image](https://github.com/user-attachments/assets/53c87da3-f684-437c-94b9-90dc710de8b1)
+
 Convert to Template
 
 ![image](https://github.com/user-attachments/assets/a390cd2a-fa36-47f5-bc10-3dcf8dc0ef5c)
