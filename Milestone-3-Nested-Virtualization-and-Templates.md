@@ -218,3 +218,6 @@ Clone successful
 
 ![image](https://github.com/user-attachments/assets/8bbc2470-81c7-4761-8b53-1c0c655dd265)
 
+# Reflection
+
+This lab was actually pretty painless. The stable foundation I built over the last two labs made this pretty simple and straightforward. The instructions were detailed and very easy to follow with minimal troubleshooting and outside research. I had to look up just a few things, like finding out how to access certain functions of vSphere. I ran into some minor issues with DHCP on pfSense but it was simply because I forgot to save my configuration. I also ran into some unexpected trouble with the very last step. My Rocky VM was not deploying properly from the template. It took me a while to figure out that I didn't start and enable vmware tools before making the template. So I just remade the template from scratch with a fresh Rocky VM. I feel confident going into the next lab.
