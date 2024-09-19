@@ -202,3 +202,8 @@ Create specification "Rocky8Specification", turn on prompt user for IPV4
 
 ![image](https://github.com/user-attachments/assets/b3e60cc3-a423-460c-af59-8caab378cd2f)
 
+Make new Rocky VM Rock-01-jake from Template and Specification
+
+Custom hostname + IPV4 address
+
+![image](https://github.com/user-attachments/assets/f1ad2a69-961c-4527-a6b9-58396b1fa60c)
