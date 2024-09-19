@@ -185,3 +185,5 @@ You should now be able to log in as named domain admin.
 
 ![image](https://github.com/user-attachments/assets/74f88455-cbcd-4f07-b7de-ba20509bf5f3)
 
+# Reflection
+This lab was a real challenge. A misconfiguration of my DNS kept causing me issues with vcenter and I eventually just had to rewrite all of my DNS record, and wipe and reinstall vcenter. DNS and Active Directory are already things I tend to have trouble with, but it was ultimately a learning experience. I also had a really hard time joining vcenter to the AD Domain. Getting their clocks to sync up was a real challenge. Even after getting the clocks fully sync'ed, for some reason it still would not join. The only way I could solve it in the end was by adding a DNS suffix to vcenter remotely. But in the end, I got everything working properly which is what matters.
