@@ -1,4 +1,4 @@
-### Adding DNS Records for nested1-3 to DC1
+# Adding DNS Records for nested1-3 to DC1
 
 ![{D1D31695-B156-4D08-ACEB-DD2776AAEBCD}](https://github.com/user-attachments/assets/770ceedf-f700-4af6-a481-1d7e218fc46c)
 
@@ -58,7 +58,27 @@ Back on ESXi: Go to networking->350-internal->Edit Settings, turn Promiscuous mo
 
 Power on nested1-3
 
+### Add to datacenter
 
+Rclick sys-350->Add Host
 
+Enter hostname set earlier
 
+![image](https://github.com/user-attachments/assets/386e74ca-745e-41bb-95a4-9870e29f11ac)
+
+creds entered earlier
+
+![image](https://github.com/user-attachments/assets/45e2fcbd-ca5c-48be-9cf9-572fe3f53491)
+
+eval license is fine for now
+
+![image](https://github.com/user-attachments/assets/55b3e94c-5338-4653-8316-13e031166f40)
+
+No need to turn lockdown on
+
+![image](https://github.com/user-attachments/assets/5d07d0ce-aa3e-4fef-bea8-c8272cc3937e)
+
+![image](https://github.com/user-attachments/assets/af6c9d69-021b-4de9-a907-847a900d3965)
+
+Repeat for nested2&3
 
