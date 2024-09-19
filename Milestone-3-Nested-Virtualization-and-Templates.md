@@ -184,7 +184,7 @@ Create VM
 
 ![image](https://github.com/user-attachments/assets/533afd78-cfeb-49dd-b5fb-d35b25a57ab0)
 
-Startup and go through installation, making "deployer use", installing vmware tools and perl, testing DNS, then shut down.
+Startup and go through installation, making "deployer use", installing vmware tools (don't forget to start + enable) and perl, testing DNS, then shut down.
 
 ![image](https://github.com/user-attachments/assets/8eb17702-3800-4c0e-8705-683d2f8654e7)
 
