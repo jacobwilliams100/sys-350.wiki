@@ -184,3 +184,4 @@ Add Domain Admins from the AD Domain as Administrators
 You should now be able to log in as named domain admin.
 
 ![image](https://github.com/user-attachments/assets/74f88455-cbcd-4f07-b7de-ba20509bf5f3)
+
