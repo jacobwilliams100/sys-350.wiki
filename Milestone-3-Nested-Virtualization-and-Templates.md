@@ -191,3 +191,14 @@ Startup and go through installation, making "deployer use", installing vmware to
 ![image](https://github.com/user-attachments/assets/f2970bca-569c-4628-b672-f790f515f998)
 
 ![image](https://github.com/user-attachments/assets/94cce75f-d132-4471-83f3-0c3696ce9419)
+
+![image](https://github.com/user-attachments/assets/5bf88d2e-e38d-4df7-b249-f417b1668a7d)
+
+Convert to Template
+
+![image](https://github.com/user-attachments/assets/a390cd2a-fa36-47f5-bc10-3dcf8dc0ef5c)
+
+Create specification "Rocky8Specification", turn on prompt user for IPV4
+
+![image](https://github.com/user-attachments/assets/b3e60cc3-a423-460c-af59-8caab378cd2f)
+
