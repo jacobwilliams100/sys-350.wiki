@@ -1,1 +1,34 @@
-# hello worudl
+# Setting up pyvmomi and VSC
+
+```sudo apt update```
+
+```sudo apt install python3-pip```
+
+```pip3 install wheel```
+
+```pip3 install pyvmomi```
+
+```pip3 install pyvim```
+
+for vscode...
+
+```sudo snap install code --classic```
+
+and git...
+
+```sudo apt install git```
+
+# Cloning git Repo
+
+Open Visual Studio Code from the (not) menu
+
+![{4330243D-0623-4347-8CC0-6A86BA280B1E}](https://github.com/user-attachments/assets/67f77f95-537a-4744-9b88-8fb7ce1e30dd)
+
+go to this icon-> clone repo (must have Git installed)
+
+![{A686BE48-218B-4D4B-B317-7041C4E0F859}](https://github.com/user-attachments/assets/4eb21df3-c668-47c6-aca9-ecdff3384cf0)
+
+and sign in to your account, select desired repo
+
+![{76772FFE-3DA1-43C6-886B-96AC11A1C52C}](https://github.com/user-attachments/assets/cf1bec4d-74ac-46da-89b5-89a7b09d08da)
+
