@@ -65,3 +65,35 @@ no kerberos
 put it on super19 only
 
 ![image](https://github.com/user-attachments/assets/0875de92-889f-473b-bf20-9fdefeeeabcb)
+
+![image](https://github.com/user-attachments/assets/3d8f3dbd-8153-40a8-8f91-83578d5b94e7)
+
+## Deliverable 3 Take a screenshot showing the second NFS Datastore
+
+![image](https://github.com/user-attachments/assets/1f074097-5bb8-4ac8-8266-1f828de89e5d)
+
+Launching new VM from Rocky8 Template
+
+![image](https://github.com/user-attachments/assets/46cc2cc8-098a-4dc2-b873-24ffcee8350d)
+
+![image](https://github.com/user-attachments/assets/da16d6f5-73ec-40ad-a4e4-21924465598e)
+
+![image](https://github.com/user-attachments/assets/c616fbe7-cdfb-4377-8b87-bae6489deaa0)
+
+![image](https://github.com/user-attachments/assets/60ae7a17-b7b4-4d23-8070-76d78e1e0358)
+
+Pick SuperX-NFS-VMs and MAKE SURE TO SELECT THIN PROVISION
+
+![image](https://github.com/user-attachments/assets/96108003-c6fe-444d-8c40-4fea5cce4d87)
+
+![image](https://github.com/user-attachments/assets/78888ae7-e79f-48d9-ab3d-cd1d658d4e85)
+
+## Deliverable 3.5: Take a screenshot of your new VM
+
+![image](https://github.com/user-attachments/assets/acf4bc25-c4f3-4742-9240-9fb39b41f5ef)
+
+### Part 2: Roles
+
+On the second tab, add a folder "rbac"
+
+![image](https://github.com/user-attachments/assets/f116cd32-8e99-4474-bbcd-290046855b9d)
