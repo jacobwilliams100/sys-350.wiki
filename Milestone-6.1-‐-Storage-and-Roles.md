@@ -97,3 +97,26 @@ Pick SuperX-NFS-VMs and MAKE SURE TO SELECT THIN PROVISION
 On the second tab, add a folder "rbac"
 
 ![image](https://github.com/user-attachments/assets/f116cd32-8e99-4474-bbcd-290046855b9d)
+
+and create three subfolders "alice" "bob" "charlie" and "shared-vms"
+
+![image](https://github.com/user-attachments/assets/9108e470-8e7a-42d3-9abd-ebd862370466)
+
+Creating AD Users for Alice/Bob/Charlie in Active Directory Users and Computer on DC1
+
+![image](https://github.com/user-attachments/assets/6998f9b2-4ede-4bda-b129-c59fe82e6b4c)
+
+Make sure to uncheck the change password requirement
+
+![image](https://github.com/user-attachments/assets/2df4deb2-f146-473d-b692-06568e4b5a3f)
+
+Create two groups:
+
+* sys350-power-user (includes alice)
+* sys350-restricted-user (contains bob and charlie)
+
+![image](https://github.com/user-attachments/assets/c26c8795-cb7b-466a-8fac-857e8d646056)
+
+Back in vSphere, rclick the alice folder, add permissions, and add these permissions
+
+![image](https://github.com/user-attachments/assets/6f35433e-0ddb-4a4b-b400-17b9e2985d13)
