@@ -48,7 +48,7 @@ and upload it to the NFS Share! (Note, it may may fail and direct you to accept 
 
 ![image](https://github.com/user-attachments/assets/c95c3370-94cb-4a3d-ab15-164de623b939)
 
-# Task 2: Another NFS Datastore for VMs
+## Task 2: Another NFS Datastore for VMs
 
 Create a new datastore...
 
@@ -92,7 +92,7 @@ Pick SuperX-NFS-VMs and MAKE SURE TO SELECT THIN PROVISION
 
 ![image](https://github.com/user-attachments/assets/acf4bc25-c4f3-4742-9240-9fb39b41f5ef)
 
-### Part 2: Roles
+# Part 2: Roles
 
 On the second tab, add a folder "rbac"
 
