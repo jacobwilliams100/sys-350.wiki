@@ -36,3 +36,6 @@ and Create!
 
 ![image](https://github.com/user-attachments/assets/7345b535-7ce5-4fd0-83d4-a1d16ad9c0d1)
 
+Making a sample file superX.txt
+
+![image](https://github.com/user-attachments/assets/789af3c5-1d47-48ae-9d4a-2092742dd863)
