@@ -171,3 +171,18 @@ uncheck power off, power on, reset and suspend
 
 back on inventory, change the restricted-user group to utilize this new role
 
+![image](https://github.com/user-attachments/assets/3c6ab384-e27c-4cc7-aa50-ddf639422365)
+
+![image](https://github.com/user-attachments/assets/496a4445-1b90-49e3-b6ae-a140b7aa2ee4)
+
+Now, relog as charlie, and see if you can power off the VM you have access to
+
+![image](https://github.com/user-attachments/assets/563ddbbe-1917-476b-8f9f-283b5c12004c)
+
+# Deliverable 6: Provide a screenshot of Charlie's VM with the PowerOn, Off actions disabled.
+
+![image](https://github.com/user-attachments/assets/71e1430e-424c-4618-a94b-49de80e5ac9f)
+
+## Deliverable 8: Reflection
+
+This lab was relatively simple and straightforward. The biggest difficulties came from navigating vSphere to set things up correctly, but this just took some browsing and exploring the different sections of the UI. Also, it took me a while to get started because I was dealing with an unrelated storage issue that was making my management VM VERY slow.
