@@ -185,4 +185,10 @@ Now, relog as charlie, and see if you can power off the VM you have access to
 
 ## Deliverable 8: Reflection
 
-This lab was relatively simple and straightforward. The biggest difficulties came from navigating vSphere to set things up correctly, but this just took some browsing and exploring the different sections of the UI. Also, it took me a while to get started because I was dealing with an unrelated storage issue that was making my management VM VERY slow.
+This lab was relatively simple and straightforward. The biggest difficulties came from navigating vSphere to set things up correctly, but this just took some browsing and exploring the different sections of the UI. Also, it took me a while to get started because I was dealing with an unrelated storage issue that was making my management VM VERY slow. I had worked with NFS a bit before in SYS-265, but it was interesting to see how virtual environments could interface with them.
+
+NFS has no security by default, and the administrator must implement security by whitelisting specific IP Addresses and hostnames. However, this can be circumvented, if an attacker hijacks the NFS server's DNS, allowing the assignment of legitimate hostnames to unauthorized IPs. NFS 3.x is especially vulnerable because it does not actually enforce any file locks; unauthorized clients can still modify/delete locked files. Similarly, data in-transit to and from NFS 3 is transmitted in clear text, meaning sensitive data could be intercepted and read without decryption.
+
+https://docs.redhat.com/en/documentation/red_hat_enterprise_linux/7/html/storage_administration_guide/s1-nfs-security#s3-nfs-security-hosts-nonnfsv4
+
+https://community.netapp.com/t5/Tech-ONTAP-Blogs/NFSv3-and-NFSv4-What-s-the-difference/ba-p/441316
