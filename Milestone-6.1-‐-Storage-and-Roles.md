@@ -22,4 +22,12 @@ No Kerberos
 
 ![image](https://github.com/user-attachments/assets/1249dac5-cf44-40da-9ebb-e7cdef770576)
 
+select this host
+
 ![image](https://github.com/user-attachments/assets/de3ac537-38e8-4af3-9db8-44542dbdd43d)
+
+and Create!
+
+![image](https://github.com/user-attachments/assets/7ad64027-75cc-4094-af4a-70ae25e2c1b2)
+
+## Deliverable 1.  Provide a screenshot that shows the NFS properties of your NFS share.
