@@ -20,7 +20,7 @@ and git...
 
 # Cloning git Repo
 
-Open Visual Studio Code from the (not) menu
+Open Visual Studio Code from the (not) start menu
 
 ![{4330243D-0623-4347-8CC0-6A86BA280B1E}](https://github.com/user-attachments/assets/67f77f95-537a-4744-9b88-8fb7ce1e30dd)
 
