@@ -39,3 +39,29 @@ and Create!
 Making a sample file superX.txt
 
 ![image](https://github.com/user-attachments/assets/789af3c5-1d47-48ae-9d4a-2092742dd863)
+
+and upload it to the NFS Share! (Note, it may may fail and direct you to accept a certificate. If so, do it!)
+
+![image](https://github.com/user-attachments/assets/fc83a20d-f9a6-4123-bf37-db0ffd204e03)
+
+## Deliverable 2.  Provide a screenshot that shows the uploaded file in your NFS share.
+
+![image](https://github.com/user-attachments/assets/c95c3370-94cb-4a3d-ab15-164de623b939)
+
+# Task 2: Another NFS Datastore for VMs
+
+Create a new datastore...
+
+![image](https://github.com/user-attachments/assets/33629d3f-6aa1-4b75-a755-6f298cd18127)
+
+NFS, NFS4.1,
+
+these settings
+
+![image](https://github.com/user-attachments/assets/75906f5f-3d3e-4b5f-9986-31db308905c7)
+
+no kerberos
+
+put it on super19 only
+
+![image](https://github.com/user-attachments/assets/0875de92-889f-473b-bf20-9fdefeeeabcb)
