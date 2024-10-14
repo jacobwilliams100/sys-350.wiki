@@ -120,3 +120,54 @@ Create two groups:
 Back in vSphere, rclick the alice folder, add permissions, and add these permissions
 
 ![image](https://github.com/user-attachments/assets/6f35433e-0ddb-4a4b-b400-17b9e2985d13)
+
+let's throw the VM from earlier in the Alice folder
+
+![image](https://github.com/user-attachments/assets/5d828d05-0aeb-4c7e-9581-73643fa75cf2)
+
+log back in as alice@jake.local
+
+![image](https://github.com/user-attachments/assets/4ecd0dca-c229-4a36-b218-d60121318311)
+
+notice, we can only access the resources in the alice folder we created earlier.
+
+## Deliverable 4: Login as alice and demonstrate you are limited to the VM placed in the alice folder.  Provide a screenshot
+
+![image](https://github.com/user-attachments/assets/791bcd08-7c92-473b-8609-e08876113d9c)
+
+Now, back on the domain admin vsphere, we will whip up a new VM in the shared-VMs folder and add some new permissions
+
+![image](https://github.com/user-attachments/assets/026111af-a09c-4b54-ab0c-db63dde4380c)
+
+![image](https://github.com/user-attachments/assets/c93ccc67-31a5-4bb6-8bb4-ffc319b6a7de)
+
+Bob and Charlie should be limited to a handful of console operations.  For instance Bob should not be able to Grab a snapshot. Relog as Bob and try it.
+
+![image](https://github.com/user-attachments/assets/0c0b417e-de84-441b-92f9-77fbcb2a7cb4)
+
+## Deliverable 5.  Provide a screenshot demonstrating that Bob's Take snapshot option is grayed out.
+
+![image](https://github.com/user-attachments/assets/49c15cf9-f95e-415d-9133-4a44fa26a9e0)
+
+Ok, we've decided that the ‘Virtual Machine’ console user role has far too much power. Figure out how to clone the role, name it something like "Virtual Machine console no power user". Edit this cloned role such that those assigned that role will not be able to perform power operations. Change the permissions for share-vms so that the restricted user group gets your new limited role. 
+
+From the administration section, clone this role
+
+![image](https://github.com/user-attachments/assets/18d25eba-a1df-4196-b5c3-1a788fa42ac6)
+
+![image](https://github.com/user-attachments/assets/0c18d1e2-8d72-4fee-8f1d-2fe3497dce86)
+
+Now edit it
+
+![image](https://github.com/user-attachments/assets/1e19a0d5-42ad-4eaf-9b6b-aba1ada8425a)
+
+![image](https://github.com/user-attachments/assets/f6585706-98b5-436f-bb61-a57af44b84c6)
+
+uncheck power off, power on, reset and suspend
+
+![image](https://github.com/user-attachments/assets/1ad4b0dd-950c-4d78-ab2e-cccda3df1f30)
+
+![image](https://github.com/user-attachments/assets/fdb4043f-72dd-4c1f-998f-b1d9ed3cb0c1)
+
+back on inventory, change the restricted-user group to utilize this new role
+
