@@ -32,3 +32,7 @@ and sign in to your account, select desired repo
 
 ![{76772FFE-3DA1-43C6-886B-96AC11A1C52C}](https://github.com/user-attachments/assets/cf1bec4d-74ac-46da-89b5-89a7b09d08da)
 
+## Deliverable 1.  Figure out how to clone your course git repository.
+
+![image](https://github.com/user-attachments/assets/afb2e1ee-70de-4730-adbf-f22453a4ce14)
+
