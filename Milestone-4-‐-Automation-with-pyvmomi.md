@@ -36,3 +36,11 @@ and sign in to your account, select desired repo
 
 ![image](https://github.com/user-attachments/assets/afb2e1ee-70de-4730-adbf-f22453a4ce14)
 
+# Enabling VMWare Tools on pfsense
+
+Will need to do this to get the program to work properly with fw01
+
+![image](https://github.com/user-attachments/assets/103ca710-acb7-4e38-9edf-0fe49043914b)
+
+![image](https://github.com/user-attachments/assets/c95732bf-f6ab-4e51-bc64-00c8f14003d0)
+
