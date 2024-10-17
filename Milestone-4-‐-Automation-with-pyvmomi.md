@@ -52,6 +52,12 @@ https://www.youtube.com/watch?v=j4XmKvVtDUA
 
 # Deliverable 3. Provide a link to a short video showing program requirements and explaining the code.
 
+https://drive.google.com/file/d/1Zm2qDoHBs13H0sy30Ji0fa4bZ3ToJwvf/view?usp=sharing
+
+# Deliverable 4: Tech Journaling
+
+You are viewing it right now.
+
 # Deliverable 5. Reflection
 
 I had a ton of difficulty with this lab, mostly because I had barely touched Python before this lab (and haven't done much programming at all in years because I fundamentally do not enjoy coding). I did not even understand how to use VSCode with GitHub; I was so confused that I couldn't get my code to sync with my repo. After watching some videos, I learned how to stage, push, pull, sync, etc. As for the program itself, I had to watch some videos and use ChatGPT learn about methods, if-then-else statements, and especially the more specific functions for interfacing with vcenter. My major hangups included figuring out how to get python to import data from a json file (I needed a dependency to make it work), the VM search/selection function, and getting it to only return details from the one selected. I kept running into an issue where option 3 would return the details (or rejection message ) for every VM no matter what, and it turned out to be because I added an extra tab to the else statement. Unlike some other languages, indentation is VERY important in Python.
