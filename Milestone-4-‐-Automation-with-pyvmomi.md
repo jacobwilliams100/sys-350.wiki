@@ -40,6 +40,11 @@ and sign in to your account, select desired repo
 
 ![image](https://github.com/user-attachments/assets/886b4dbb-8741-4aec-9144-833c0a93c1b4) 
 
+## Writing the program with Python
+
+code may be found in this repo:
+https://github.com/jacobwilliams100/sys-350/blob/main/project4point1.py
+
 ## Enabling VMWare Tools on pfsense
 
 Will need to do this to get the program to work properly with fw01
