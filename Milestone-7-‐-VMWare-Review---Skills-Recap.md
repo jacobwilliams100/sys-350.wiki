@@ -68,7 +68,7 @@ we need to make a quick modification to index.html
 
 # 3. Clone Ubuntu Template for 2 new servers: Backup01-yourname and Monitor01-yourname
 
-My template was too big so I had to make a new smaller Ubuntu VM (backup) and clone it to make monitor. But we can still use the customization options created in the previous lab
+My template was too big so I had to make a new smaller Ubuntu VM (backup) and clone it to make monitor. But we can still use the specification created in the previous lab
 
 ![image](https://github.com/user-attachments/assets/7f1e8900-733c-4abc-9d86-58bd283096d6)
 
@@ -86,4 +86,76 @@ Some quick tests
 
 ![image](https://github.com/user-attachments/assets/727cd0d8-fda0-480a-b727-7849c10f97e2)
 
-Now we convert it to template
+Now we can save this setup as a template
+
+![image](https://github.com/user-attachments/assets/b31a5907-67e6-4d57-8a08-55e86615034f)
+
+and we will make monitor1-jake from this template plus the specification
+
+![image](https://github.com/user-attachments/assets/2d734615-c6f7-49e0-b192-5a5a22f1dfbd)
+
+![image](https://github.com/user-attachments/assets/d84e8d3d-3415-44ba-a802-ed6b2d684bee)
+
+![image](https://github.com/user-attachments/assets/b618a40d-c722-4eb4-a923-8bc352a531db)
+
+We will need to set static IPv4 for this VM manually because it was originally intended to be used with DHCP. Not a big deal.
+
+![image](https://github.com/user-attachments/assets/abf90df4-251e-4d48-8a15-0b98c672e398)
+
+Running some tests
+
+![image](https://github.com/user-attachments/assets/44d5bbbf-a5c2-4935-b1c0-5b2bef00fe80)
+
+# 4. Configure Firewall settings
+
+Both DMZ and MGMT have been given internet access as part of setup
+
+![image](https://github.com/user-attachments/assets/f7a62631-9605-453e-877f-368e9114b12e)
+
+![image](https://github.com/user-attachments/assets/6100da43-3c1d-4a4c-9fb4-97821ab87007)
+
+But we will try instead to professionalize these rules into a fully realized policy
+
+# 5. Users/Roles
+
+We do this mostly on DC1-jake
+
+create webdev and sysadmin groups
+
+![image](https://github.com/user-attachments/assets/eb35b009-f2a8-4eff-b8cb-124604be5d1e)
+
+add two sample users to each
+
+![image](https://github.com/user-attachments/assets/0bf387a3-bebe-4641-8743-dbf03ebb59a8)
+
+and add them to the corresponding groups
+
+![image](https://github.com/user-attachments/assets/a350f728-e0d6-4917-ac64-63969b899bb0)
+
+Back on vcenter...
+
+make a webdev folder (contains web1 and web2)
+
+and a sysadmin folder (contains backup1 and monitor1)
+
+![image](https://github.com/user-attachments/assets/24eeda93-7823-46f8-b229-2645a2403996)
+
+Add webdev AD group as Virtual Machine Power User to the webdev folder
+
+![image](https://github.com/user-attachments/assets/455f4987-7283-441f-9a14-a308cd43bb88)
+
+and sysadmin AD group as Virtual Machine Power User to both folders.
+
+![image](https://github.com/user-attachments/assets/f473ead2-794d-4e9b-a263-797b80d67f12)
+
+Now try logging in as webdev1 to see what is accessible
+
+![image](https://github.com/user-attachments/assets/10625412-4078-4e66-93e7-b2da15d8b54d)
+
+As expected, webdevs can only access the DMZ webservers
+
+try again with sysadmin1
+
+![image](https://github.com/user-attachments/assets/719c928d-e5ff-4899-91f7-e9df2ccfe0ea)
+
+It is working as expected
