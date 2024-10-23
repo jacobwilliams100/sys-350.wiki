@@ -116,6 +116,18 @@ Both DMZ and MGMT have been given internet access as part of setup
 
 But we will try instead to professionalize these rules into a fully realized policy
 
+LAN Rules
+
+![image](https://github.com/user-attachments/assets/139557c4-1d85-4778-af2c-15ca9e698126)
+
+DMZ Rules
+
+![image](https://github.com/user-attachments/assets/9b1654bd-e637-413a-98b9-75c4dde5177a)
+
+MGMT Rules
+
+![image](https://github.com/user-attachments/assets/5c8a1a10-8189-49ad-b7c7-035500d4fe5d)
+
 # 5. Users/Roles
 
 We do this mostly on DC1-jake
@@ -159,3 +171,7 @@ try again with sysadmin1
 ![image](https://github.com/user-attachments/assets/719c928d-e5ff-4899-91f7-e9df2ccfe0ea)
 
 It is working as expected
+
+# Reflection
+
+The individual listed steps of this lab were all pretty straightforward and I didn't have much trouble with them because they were mostly things I've done before. However, I encountered two major problems that really slowed me down. While playing with my pyvmomi code over the weekend, I accidentally shut down all of my VMs at the  same time, including my vcenter host. After starting back up, it wasn't working right, and couldn't connect to any VMs. I did a number of things including manually restarting the vcenter services with ```service-control --start --all``` however some services remained down. I spent a long time on this and eventually restored full functionality to vcenter but it became very unreliable and everything would disconnect literally every few seconds, so simple actions like starting a new VM would take upwards of 30 minutes. Also, I ran into really bad issues with storage space. My ESXi host only has 1 disk and by now it was nearly full. Even after deleting some old stuff, I still didn't have enough space to deploy Ubuntu VMs from the template I had created. Because you can't shrink a template, I needed to make a new (smaller) Ubuntu template from scratch, which added a lot of time especially combined with the ultra-slow vcenter operations.
