@@ -1,6 +1,6 @@
 Your task is to develop a total of six actions that can be taken against a filtered set of VMs.  Usually these can be paired without too much difficulty.  For example, the code for poweron and power off is quite similar. 
 
-## actions implmented:
+## Actions Omplmented:
 
 * Power On a VM
 * Power Off a VM
