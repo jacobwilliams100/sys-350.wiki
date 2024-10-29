@@ -14,3 +14,5 @@ get into IPMI using address from spreadsheet
 
 Connect USB to super
 
+![image](https://github.com/user-attachments/assets/29770250-e679-437a-904a-439eb00e05c6)
+
