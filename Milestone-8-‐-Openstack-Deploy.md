@@ -24,6 +24,8 @@ enter iKVM
 
 Reboot Super and use f11->boot menu, boot from UDISK (USB)
 
+NOTE: at this point I could not get Super19 to recognize the USB. I troubleshooted this for a while and the solution that worked was using a newer version of Xubuntu (24.04.1) so I repeated the above steps with that OS to get to this point.
+
 ![{0B84902C-8497-460F-AD1B-7283A709DE47}](https://github.com/user-attachments/assets/01e379ba-2b79-4ee9-9f9f-c6ae5d53d9d3)
 
 ![{7ED0B06C-8768-47AB-A527-1CB3BEF52A11}](https://github.com/user-attachments/assets/04e841f5-0401-4662-abd4-f902a645082c)
@@ -41,3 +43,25 @@ We will be wiping the disk
 ![{056BC672-13BB-4CD5-AF8B-59C952D7C213}](https://github.com/user-attachments/assets/cf67279a-ddb0-4dd5-9181-201ffbd2f5a7)
 
 May take some time...
+
+![{D64F081B-5953-4FCE-97D0-A926DBF43E74}](https://github.com/user-attachments/assets/b9990008-fed2-4927-a555-d18fe0312b7b)
+
+when it finishes, go ahead and restart (don't forget to remove USB)
+
+When it turns back on, configure the network assignment.
+
+Get the information from the assignment spreadsheet.
+
+![{C613CD72-54C7-47F2-B672-2AE66694ECEF}](https://github.com/user-attachments/assets/86de6235-2643-4a33-8e7d-e65b98a6bcc2)
+
+ping to gateway, internet
+
+![{A9EC158F-75D9-431C-A56E-DC57C496F096}](https://github.com/user-attachments/assets/900d9a35-0a0d-4da0-8078-06b47ae9a97b)
+
+NOTE: At this point I had extreme difficulty getting chrome remote desktop to work in ubuntu, so I went back and tried the old ubuntu version (22.04) and miraculously it worked this time, so I repeated all of the above steps for the new installation.
+
+Installing Chrome Remote Desktop
+
+Installing Chrome Remote Desktop
+
+![{C4AA8E52-FE43-4896-9B77-9E8EFFF63041}](https://github.com/user-attachments/assets/fbef0965-dca9-474e-baf3-ba75db84b6ee)
