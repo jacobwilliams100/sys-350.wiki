@@ -16,3 +16,12 @@ Connect USB to super
 
 ![image](https://github.com/user-attachments/assets/29770250-e679-437a-904a-439eb00e05c6)
 
+enter iKVM
+
+![{38C135AB-E4A6-4872-8175-6D2692D5D6EE}](https://github.com/user-attachments/assets/654cc041-001b-408a-834c-7861b81847eb)
+
+# Task 3: Install Xubuntu on Super
+
+Reboot Super and use f11->boot menu, boot from UDISK (USB)
+
+![{0B84902C-8497-460F-AD1B-7283A709DE47}](https://github.com/user-attachments/assets/01e379ba-2b79-4ee9-9f9f-c6ae5d53d9d3)
