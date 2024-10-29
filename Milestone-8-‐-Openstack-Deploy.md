@@ -25,3 +25,19 @@ enter iKVM
 Reboot Super and use f11->boot menu, boot from UDISK (USB)
 
 ![{0B84902C-8497-460F-AD1B-7283A709DE47}](https://github.com/user-attachments/assets/01e379ba-2b79-4ee9-9f9f-c6ae5d53d9d3)
+
+![{7ED0B06C-8768-47AB-A527-1CB3BEF52A11}](https://github.com/user-attachments/assets/04e841f5-0401-4662-abd4-f902a645082c)
+
+Run through installation process
+
+no internet
+
+![{65651513-F701-4592-9BAE-2106AFAD5DC0}](https://github.com/user-attachments/assets/f9326c5a-47b4-4197-a8e2-b3733d16e3e5)
+
+We will be wiping the disk
+
+![{875C4086-7B7B-4B5D-A5A8-2069E1258756}](https://github.com/user-attachments/assets/ed196843-3bb1-4f32-bf29-c44f210fc892)
+
+![{056BC672-13BB-4CD5-AF8B-59C952D7C213}](https://github.com/user-attachments/assets/cf67279a-ddb0-4dd5-9181-201ffbd2f5a7)
+
+May take some time...
