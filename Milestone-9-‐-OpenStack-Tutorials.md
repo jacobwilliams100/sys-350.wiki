@@ -4,6 +4,8 @@ Our system meets the recommended specifications.
 
 ![{5202A173-64D1-4BC9-903F-E1D48E875866}](https://github.com/user-attachments/assets/891b523f-396c-413e-afaf-72e53f7481c4)
 
+## Services
+
 List registered microstack services with ```microstack.openstack catalog list```
 
 ![{764CECCA-2C36-4E6D-AF7E-A967996665F3}](https://github.com/user-attachments/assets/7c4bc15b-ea44-4d58-be2c-3d7c1fa668a3)
@@ -13,3 +15,156 @@ Each service has three endpoints:
 * admin provides access for the admin project.
 * public provides access for other projects.
 
+## Keystone
+
+Microstack uses keystone to manage identities, domains and projects. It is what it uses to handle **authentication**
+
+To list all users, run ```microstack.openstack user list```
+
+![{3BA7791D-E6EB-4A04-B5B7-AB019B9D356A}](https://github.com/user-attachments/assets/147d8609-1c4c-4125-9100-8bd395f62aae)
+
+## Glance
+
+Micostack uses Glance to manage images (templates for provisioning instances)
+
+list all of microstack's instances with ```microstack.openstack image list```
+
+![{DF98EC56-21FC-49D4-A12D-D24C385FC630}](https://github.com/user-attachments/assets/21c9c3a5-7f31-4f38-9b69-3f0a8e4d988f)
+
+CirrOS is already present in Glance
+
+## Neutron
+
+Neutron is how MicroStack manages networks and network devices. This includes virtual networks, subnets, routers, and security groups.
+
+To list all of MicroStack's virtual networks, use ```microstack.openstack network list```
+
+![{43F5910D-D39B-4DB6-91E4-231E4768ACB1}](https://github.com/user-attachments/assets/a608078e-3b01-4a28-aa22-ef4552aaabc0)
+
+## Nova
+
+Nova is how MicroStack manages computing resources. It handles scheduling, resource provisioning, and termination.
+
+List all hypervisors managed by Nova with ```microstack.openstack hypervisor list```
+
+![{F644843D-FE4D-41C3-9C56-FA624D4BD5E4}](https://github.com/user-attachments/assets/9b8c0b8c-e7bb-44cf-a7e3-76ff913fa504)
+
+# 4. Navigate through the OpenStack dashboard menu
+
+The dashboard is how we manage Microstack
+
+## Change the theme
+
+Go ahead and sign in to the MicroStack dashboard with your credentials
+
+(if you forget your password, you can retrieve it with ```sudo snap get microstack config.credentials.keystone-password```)
+
+![{1BDA2F8D-A942-456B-A3A5-42747A9F6AB5}](https://github.com/user-attachments/assets/1c4173f3-804a-4dc3-b329-e3075113a6de)
+
+Go to Admin->Themes
+
+![{78C7424E-B993-41C3-8CD4-7E5FD3E419CF}](https://github.com/user-attachments/assets/d2ee8405-8827-4812-acd4-2bca1bc64f89)
+
+Picking a different theme will change the visual appearance of the Dashboard
+
+![{53E61F41-A08D-4E25-984E-19BE45D4D4CA}](https://github.com/user-attachments/assets/62a0dc9c-1c49-4811-9973-7a4c53801d67)
+
+## Change Admin password
+
+Go to admin->Settings
+
+![{78C7424E-B993-41C3-8CD4-7E5FD3E419CF}](https://github.com/user-attachments/assets/d2ee8405-8827-4812-acd4-2bca1bc64f89)
+
+and on the left bar, click "Change Password"
+
+![{51CF86BF-A659-480D-AA2D-A64574EFFCE0}](https://github.com/user-attachments/assets/12e36439-7d6d-4324-8271-cd17466d39af)
+
+Here, you can change your password. This is a good idea, because the default one is kind of unwieldy. You will need to log back in afterward.
+
+![{EF026448-A76B-4FAB-91B2-7F97A3691120}](https://github.com/user-attachments/assets/4a8349f6-a472-4fc7-9adb-d23be0cdff90)
+
+Also on this menu, ```Openstack RC File```
+
+![{B602EC60-A55D-42DD-BD29-678F1C509C15}](https://github.com/user-attachments/assets/6e5b0df2-006a-4a84-b7a7-e9d6b49e201b)
+
+And execute it: ```source ~/Downloads/admin-openrc.sh```
+
+![{8E428DDB-3181-4750-9EDF-37A4C6E174E6}](https://github.com/user-attachments/assets/8a32c8d4-1d67-4bee-8996-20c025e050bb)
+
+Enter your new password
+
+This is necessary for us to continue managing MicroStack from the command line.
+
+### Adding a new admin
+
+(go to the "users" menu on the sidebar)
+
+![{195D6485-195F-4E5D-B049-378BE8457B43}](https://github.com/user-attachments/assets/7c8f2a1f-3545-4567-b2b8-28ee94242198)
+
+Relog as this new account and repeat the Open RC process:
+
+![{C3014CC1-B21A-47B6-8CB8-19F054D919B7}](https://github.com/user-attachments/assets/b9a83fac-3a25-4bcc-98f1-77750b7ba656)
+
+![{52B94117-D0C5-40BB-A129-941A106DE87D}](https://github.com/user-attachments/assets/99c6709b-0c84-4bc5-b837-d3acfd530959)
+
+## Navigate through the project menu
+
+Click the "admin" icon in the upper left, and you can see the current project. So far, there are no others.
+
+Click "Project on the left to go to the project menu
+
+![{5509C2E3-995C-49BF-8E3E-BE4CFCB6062A}](https://github.com/user-attachments/assets/d4fe5790-4f97-4f1b-960f-1775f6b33e60)
+
+API Access has to do with API endpoints
+
+Compute has to do with computing resources
+
+Network has to do with networking resources
+
+To list all images for project "admin" go to Project->Compute->Images
+
+![{DEF3EF47-2F92-4866-98B1-2E3EC5F8845C}](https://github.com/user-attachments/assets/291c1655-c724-40d5-9713-4687fd0a3cea)
+
+We only have the Cirros image so far.
+
+## Navigate through the admin menu
+
+If we go to Admin->Compute->Hypervisors, we can see all hypervisors. Explore other sections of the Admin menu
+
+![{C2E6CB9F-3AA2-4E26-AC64-DAF152C1E8D4}](https://github.com/user-attachments/assets/6c927501-14ca-458b-9d96-e048e5ff67d9)
+
+![{393FD556-05C3-4F23-A0C4-FAAFEC081A07}](https://github.com/user-attachments/assets/e756aa76-92d9-453b-a474-b8dbf6f605f6)
+
+## Navigate through the Identity Menu
+
+The Identity menu (also on the left bar) has 5 sections:
+
+* Projects (access to project accounts)
+
+* Users (access to user accounts)
+
+* Groups (access to user groups)
+
+* Roles (Access to user roles)
+
+* Application credentials (access to application credentials)
+
+For example To list all user user roles, go to Identity->Roles
+
+![{A9F85288-2804-4F7C-9143-7902B99361BB}](https://github.com/user-attachments/assets/8db07a3b-3a71-4599-b586-14d5fc8a1878)
+
+# 5. Manage instance templates, including images and flavors
+
+## Manage Images
+
+Images are roughly equivalent to vcenter's templates. They contain a guest OS and are used for provisioning instances. '
+
+Let's start by downloading the Ubuntu 20.04 LTS image at: 
+
+https://cloud-images.ubuntu.com/focal/current/focal-server-cloudimg-amd64-disk-kvm.img?_gl=1*ook7lr*_gcl_au*MzQ0MDkzMzkxLjE3MzAyOTUzMTM.&_ga=2.91766234.1152698332.1730295311-1441464494.1730295311
+
+![{C5CDC2BE-B67C-4462-A967-C2770FE39524}](https://github.com/user-attachments/assets/805a227d-d47d-4dde-8c25-7977b7407a08)
+
+To upload the image to Glance: 
+
+```microstack.openstack image create --disk-format qcow2 --min-disk 8 --min-ram 512 --file ~/Downloads/focal-server-cloudimg-amd64-disk-kvm.img --private ubuntu-focal```
