@@ -62,6 +62,4 @@ NOTE: At this point I had extreme difficulty getting chrome remote desktop to wo
 
 Installing Chrome Remote Desktop
 
-Installing Chrome Remote Desktop
-
 ![{C4AA8E52-FE43-4896-9B77-9E8EFFF63041}](https://github.com/user-attachments/assets/fbef0965-dca9-474e-baf3-ba75db84b6ee)
