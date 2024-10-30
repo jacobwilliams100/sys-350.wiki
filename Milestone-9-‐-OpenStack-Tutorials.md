@@ -168,3 +168,69 @@ https://cloud-images.ubuntu.com/focal/current/focal-server-cloudimg-amd64-disk-k
 To upload the image to Glance: 
 
 ```microstack.openstack image create --disk-format qcow2 --min-disk 8 --min-ram 512 --file ~/Downloads/focal-server-cloudimg-amd64-disk-kvm.img --private ubuntu-focal```
+
+Output should look something like this
+
+![{51E6D539-48DD-4D97-BF24-D8304E692B0B}](https://github.com/user-attachments/assets/7fc4dd96-dd00-430f-a31a-0ae548569d15)
+
+to list all images, run ```microstack.openstack image list```
+
+![{0DF991C7-E1B0-404C-BE74-96B82E607BD8}](https://github.com/user-attachments/assets/86a7c613-ca16-4e35-b81e-5b5dba6e3115)
+
+As we can see, the ```ubuntu-focal``` image was added
+
+Back on the web UI, if we go to Admin->Compute->Images
+
+It is now available here as well
+
+![{A4812700-1F73-4ED9-B3D0-1393B76381E6}](https://github.com/user-attachments/assets/34c12663-8e60-4da2-826b-859e9d37a0a1)
+
+You can also upload images using this menu by clicking the "Create Image" button
+
+![{D7D2E714-4F91-4E35-968E-74FEED3218BE}](https://github.com/user-attachments/assets/ad5d4c82-9042-467d-a95e-6a92750849f7)
+
+## Manage flavors
+
+Flavors are used alongside instances to choose which/how much resources are assigned to a VM. They are equivalent to vcenter's Customization Specifications.
+
+To create a basic flavor, run ```microstack.openstack flavor create --ram 1024 --disk 10 --vcpus 1 myflavor```
+
+![{8AA7402F-DA6D-479B-B610-67438CC19FF6}](https://github.com/user-attachments/assets/c9c1d7bd-d2ac-4827-90da-c36eb70d953f)
+
+To list all flavors, run ```microstack.openstack flavor list```
+
+![{7DAFA977-8DF3-4C6C-965D-6C23BB8BB365}](https://github.com/user-attachments/assets/61da674e-451b-4712-b440-fd341274b675)
+
+As we can see, the new ```myflavor``` is now here
+
+We can also create the flavor in the web UI by going to Admin->Compute->Flavors->Create Flavor
+
+![{09948504-5EDC-49A8-A1FA-5C09477C5E60}](https://github.com/user-attachments/assets/f88c803d-fb8c-4555-912c-1ac4bd4e9f0b)
+
+![{63238956-B409-4EE6-AA43-671980F15EA6}](https://github.com/user-attachments/assets/bdc2697e-8b4f-4dbf-9f39-aef45791cc0f)
+
+#6. Use the concept of domains, roles, users and groups to manage identities
+
+## Manage domains
+
+Domains are high-level collections of projects, groups, and users. They are used for multi-tenancy in MicroStack/OpenStack
+
+We will create a simple domain with ```microstack.openstack domain create --description "test" newdomain```
+
+![{754BE311-2660-40DD-9B6F-743670202DC4}](https://github.com/user-attachments/assets/a33bab87-9a73-4ceb-83c0-13f193a70f39)
+
+Then list all domains with ```microstack.openstack domain list```
+
+![{3B5FBB06-3702-4C68-8045-FE942832D1DC}](https://github.com/user-attachments/assets/e9fcbc94-913c-4eb4-af2f-4eb68644df57)
+
+We create a new admin user for this domain with:
+
+```microstack.openstack user create --domain newdomain --password admin admin```
+
+and
+
+```microstack.openstack role add --domain newdomain --user-domain newdomain --user admin admin```
+
+![{C4B0DFFA-7F76-4F79-9F62-FD8C3BCF1E35}](https://github.com/user-attachments/assets/ea0fefca-0a6f-464b-8fb2-3ae9dfdb2df1)
+
+![{578928F2-FE46-419F-B4A3-8DB4AF61AE90}](https://github.com/user-attachments/assets/a883a24a-a236-41b5-9f4a-09d30e65eb24)
