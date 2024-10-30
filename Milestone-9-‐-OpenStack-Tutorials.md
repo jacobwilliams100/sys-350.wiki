@@ -233,4 +233,5 @@ and
 
 ![{C4B0DFFA-7F76-4F79-9F62-FD8C3BCF1E35}](https://github.com/user-attachments/assets/ea0fefca-0a6f-464b-8fb2-3ae9dfdb2df1)
 
-![{578928F2-FE46-419F-B4A3-8DB4AF61AE90}](https://github.com/user-attachments/assets/a883a24a-a236-41b5-9f4a-09d30e65eb24)
+You should now be able to log into the web UI with these credentials
+
