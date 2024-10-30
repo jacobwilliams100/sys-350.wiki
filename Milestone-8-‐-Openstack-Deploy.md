@@ -63,3 +63,54 @@ NOTE: At this point I had extreme difficulty getting chrome remote desktop to wo
 Installing Chrome Remote Desktop
 
 ![{C4AA8E52-FE43-4896-9B77-9E8EFFF63041}](https://github.com/user-attachments/assets/fbef0965-dca9-474e-baf3-ba75db84b6ee)
+
+![image](https://github.com/user-attachments/assets/9df3e13d-5268-4857-a823-7cff9adb5999)
+
+## Deliverable 1.  Provide a Screenshot that Shows the CRD Banner and the running version of xubuntu
+
+![image](https://github.com/user-attachments/assets/ee485dfa-31dc-424a-bdbc-4a1537c08686)
+
+# Task 4: Install OpenStack
+
+Install Microstack (beta channel) with ```sudo snap install microstack --devmode --beta```
+
+![image](https://github.com/user-attachments/assets/9d669cd0-6ff4-4b24-82e8-53262bfa3b21)
+
+finished!
+
+![image](https://github.com/user-attachments/assets/80605032-9ebd-46f0-a226-41c81ee8c8a6)
+
+initialize with ```sudo microstack init --auto --control```
+
+![image](https://github.com/user-attachments/assets/e1ed9b3d-8ffb-488a-8d4e-35f0f07ea788)
+
+(may take a while)
+
+![image](https://github.com/user-attachments/assets/249b3f21-50e3-4503-a747-74e3b0405942)
+
+Access OpenStack via web browser to ```http://10.20.20.1/```
+
+![image](https://github.com/user-attachments/assets/4602a1cf-8136-4347-9bef-c39eafb45ae4)
+
+Find the password with ```sudo snap get microstack config.credentials.keystone-password```
+
+![image](https://github.com/user-attachments/assets/79817eea-5ae0-429a-acee-e1687d28340a)
+
+Logging in
+
+![image](https://github.com/user-attachments/assets/f580a751-3130-4870-88f9-ea0aa514b302)
+
+Landing page
+
+![image](https://github.com/user-attachments/assets/4ea2ee50-5d76-4214-a4e0-590925bf9ff1)
+
+Go to computer->images to see the CirrOS image made during the build
+
+![image](https://github.com/user-attachments/assets/1e7fcf78-0e12-43b3-b9ae-abc724f244db)
+
+![image](https://github.com/user-attachments/assets/859bd6f3-2414-439d-a5f7-b3f8ed5431e7)
+
+Launch your first OpenStack instance (VM) called “test” based on that CirrOS image with ```microstack launch cirros --name test```
+
+![image](https://github.com/user-attachments/assets/1f7af41d-ed03-4084-bd2c-0eb9aca5ca5a)
+
