@@ -114,3 +114,22 @@ Launch your first OpenStack instance (VM) called “test” based on that CirrOS
 
 ![image](https://github.com/user-attachments/assets/1f7af41d-ed03-4084-bd2c-0eb9aca5ca5a)
 
+SSH into this new insance with the provided command ```ssh -i /home/jake/snap/microstack/common/.ssh/id_microstack cirros@10.20.20.175```
+
+(default password is ```gocubsgo```)
+
+once in, try running a command!
+
+![image](https://github.com/user-attachments/assets/0e9f0b1f-cd58-41ad-93bd-6600a47b1aa1)
+
+You can also access test through the web UI by going to ```Instances```
+
+![image](https://github.com/user-attachments/assets/eff6144f-c452-4ffb-be8d-0ad7140f6af9)
+
+## Deliverable 2.  Provide screenshots that shows your running OpenStack Dashboard that includes your running instance and has identifying information about your group!
+
+![image](https://github.com/user-attachments/assets/5e6135a4-409d-4234-8bb7-4bac51e1caad)
+
+## Deliverable 3.  Tech Journal - Basic Documentation - Make sure to clearly document your Basic OpenStack Server Network Information and the commands that you used to install OpenStack.
+
+You are reading it.
