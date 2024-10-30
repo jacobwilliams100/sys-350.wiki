@@ -133,3 +133,7 @@ You can also access test through the web UI by going to ```Instances```
 ## Deliverable 3.  Tech Journal - Basic Documentation - Make sure to clearly document your Basic OpenStack Server Network Information and the commands that you used to install OpenStack.
 
 You are reading it.
+
+# Reflection
+
+Oddly, the most challenging part of this for me was getting Chrome Remote Desktop running properly. I tried so many different ways of installing it natively and could never get the config screen to come up, so instead I installed it via SSH which eventually worked. From there, everything was relatively easy. Microstack/Openstack seems like an intuitive, stable, and lightweight virtualization platform and I am looking forward to learning how to do more things with it.
