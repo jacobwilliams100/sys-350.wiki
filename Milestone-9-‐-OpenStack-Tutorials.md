@@ -447,3 +447,25 @@ Install openstack client with ```pip install python-openstackclient```
 
 ![{E5E2B5A3-949C-427A-BAF3-5A4D87A197AB}](https://github.com/user-attachments/assets/05a226d5-3dca-4289-9691-6f4279f4abcd)
 
+executing OpenRC file for newuser with ```source newproject-openrc.sh```
+
+![image](https://github.com/user-attachments/assets/78a95f1a-c5bc-42ba-80e6-c5b7ead2918b)
+
+Then, create a key pair for this user with ```openstack --insecure keypair create --private-key ./newkeypair.pem --type ssh newkeypair```
+
+![image](https://github.com/user-attachments/assets/c52e0c36-c764-4dde-ba17-c02acb7c290f)
+
+Back in the web UI, go to Key Pairs in the sidebar and you will see that the key pair has been added!
+
+![image](https://github.com/user-attachments/assets/b1d74122-9e3d-420a-bc59-da4791d3eb01)
+
+![image](https://github.com/user-attachments/assets/0d5d4cb4-9adf-4fa1-bf8b-c3739d27cd7d)
+
+# 8. Networks
+
+## Credentials
+
+Make sure you are already logged in as ```newuser``` (we did this in the last lab)
+
+
+
