@@ -430,3 +430,16 @@ We can also open the web UI and go to Project->Computer->Images
 ## Manage Tenant Resources
 
 We need to install some things to get this to work properly.
+
+Install python3-pip and python 3.10 with ```sudo apt install python3-pip python3.10-venv -y```
+
+![{56C961DB-5683-47DA-8DF9-564E14C03704}](https://github.com/user-attachments/assets/4d5c6a2a-9a84-444d-9a2d-b3aaa2e85b55)
+
+startup venv with ```python3 -m venv venv```
+
+![{6582CBE7-A270-4E37-BA7E-1710DBBDBE80}](https://github.com/user-attachments/assets/cc534d55-c25c-4639-9b36-1c72a03bc8db)
+
+execute venv with ```source venv/bin/activate```
+
+![{8EFE9A0C-0797-4DED-A4B1-06C7DA72D99A}](https://github.com/user-attachments/assets/a15e709a-fb70-44a7-8189-8ed41ca0cf05)
+
