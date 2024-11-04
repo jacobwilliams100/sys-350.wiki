@@ -233,5 +233,15 @@ and
 
 ![{C4B0DFFA-7F76-4F79-9F62-FD8C3BCF1E35}](https://github.com/user-attachments/assets/ea0fefca-0a6f-464b-8fb2-3ae9dfdb2df1)
 
+You need to complete an extra step to enable multi-domain to get this to work properly.
+
+```sudo bash -c 'cat > /var/snap/microstack/common/etc/horizon/local_settings.d/_10_enable_multidomain_support.py' << EOF```
+
+```OPENSTACK_KEYSTONE_MULTIDOMAIN_SUPPORT = TRUE```
+
+```EOF```
+
 You should now be able to log into the web UI with these credentials
+
+
 
