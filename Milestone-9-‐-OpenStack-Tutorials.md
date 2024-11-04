@@ -443,3 +443,7 @@ execute venv with ```source venv/bin/activate```
 
 ![{8EFE9A0C-0797-4DED-A4B1-06C7DA72D99A}](https://github.com/user-attachments/assets/a15e709a-fb70-44a7-8189-8ed41ca0cf05)
 
+Install openstack client with ```pip install python-openstackclient```
+
+![{E5E2B5A3-949C-427A-BAF3-5A4D87A197AB}](https://github.com/user-attachments/assets/05a226d5-3dca-4289-9691-6f4279f4abcd)
+
