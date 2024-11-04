@@ -343,6 +343,42 @@ We will assign the member role to the newgroup group on the newproject project w
 
 Back on the web UI, go to Identity->Groups, and under actions, click "Manage Members"
 
-![image](https://github.com/user-attachments/assets/162cba70-9a56-4a9a-91c3-8dd99ec518f9)
+![image](https://github.com/user-attachments/assets/8de6a18a-37e6-484e-9963-f289da565b03)
 
-Notice user newuser has been added. Click "Add Users"
+Notice user "newuser" has been added to the group. Click "Add Users"
+
+![image](https://github.com/user-attachments/assets/fa6ddf8f-a50f-4e1d-abe1-bffd0a45e303)
+
+We can add users to groups from this screen too.
+
+![image](https://github.com/user-attachments/assets/4a40434a-fb38-4c17-b900-03d230bd8a04)
+
+Go to Identity->Projects and click "Manage Memebers"
+
+![image](https://github.com/user-attachments/assets/015617d7-c806-4d79-ae9e-c3812b83f7f6)
+
+Under the "Project Groups" tab, we can add groups to projects
+
+![image](https://github.com/user-attachments/assets/a7683c25-70ca-4d0c-9edc-ece874729c54)
+
+## Finishing Setting up Admin User
+
+To finish setting up the "admin" user in "newdomain" we need to assign the roles member and admin to this user in the project newproject. Use these commands:
+
+```microstack.openstack role add --project newproject --project-domain newdomain --user admin --user-domain newdomain member```
+
+```microstack.openstack role add --project newproject --project-domain newdomain --user admin --user-domain mydomain admin```
+
+![image](https://github.com/user-attachments/assets/7f7df12b-a76c-41af-b616-af39c45ac3a5)
+
+Back on the web UI, click the dropdown in the upper-left and select newproject
+
+![image](https://github.com/user-attachments/assets/b864d806-1c9b-4dc0-b4cf-5a83ce5f630a)
+
+To download the RC file, go to Admin->OpenStack RC File
+
+![image](https://github.com/user-attachments/assets/de4de2d8-b678-41bd-bccd-ab812feba836)
+
+![image](https://github.com/user-attachments/assets/023f1029-05d7-4219-98d6-99d275bba049)
+
+We will not proceed with executing the file because it caused problems the first time I did this in the tutorial.
