@@ -209,9 +209,9 @@ We can also create the flavor in the web UI by going to Admin->Compute->Flavors-
 
 ![{63238956-B409-4EE6-AA43-671980F15EA6}](https://github.com/user-attachments/assets/bdc2697e-8b4f-4dbf-9f39-aef45791cc0f)
 
-#6. Use the concept of domains, roles, users and groups to manage identities
+# 6. Use the concept of domains, roles, users and groups to manage identities
 
-## Manage domains
+## Manage Domains
 
 Domains are high-level collections of projects, groups, and users. They are used for multi-tenancy in MicroStack/OpenStack
 
@@ -382,3 +382,51 @@ To download the RC file, go to Admin->OpenStack RC File
 ![image](https://github.com/user-attachments/assets/023f1029-05d7-4219-98d6-99d275bba049)
 
 We will not proceed with executing the file because it caused problems the first time I did this in the tutorial.
+
+# 7. Multi-tenancy
+
+## Enable Multi-Tenancy
+
+OpenStack is multi-tenant by default; Multi-tenancy allows multiple organizations to use the same OpenStack server simultaneously. OpenStack uses its identity features to sort tenant resources. Specifically, using domains, users, groups, and projects.
+
+Microstack will need to have a setting changed to allow for multiple domains. We already did this in part 6, but here is a refresher.
+
+```sudo bash -c 'cat > /var/snap/microstack/common/etc/horizon/local_settings.d/_10_enable_multidomain_support.py' << EOF```
+
+```OPENSTACK_KEYSTONE_MULTIDOMAIN_SUPPORT = TRUE```
+
+```EOF```
+
+Each domain has its own set of accounts and roles.
+
+## Switch to the User Account
+
+Log into the web UI with the newuser account
+
+![image](https://github.com/user-attachments/assets/acc7383f-d8a6-4526-997d-38ce08d6fa46)
+
+Download the OpenStack RC File
+
+![image](https://github.com/user-attachments/assets/f2941acc-13df-4315-9232-6674f7c37b3f)
+
+And run it with ```source ~/Downloads/myproject-openrc.sh```
+
+![image](https://github.com/user-attachments/assets/d62806f5-c72b-4225-ba40-91737a86ff07)
+
+## Manage Global Resources
+
+In OpenStack, global resources are shared across all projects and domains and can be managed by all users with the "admin" role assigned. Tenent resources are limited to a single project or domain, of which "member" users can manage.
+
+To list all images, execute ```microstack.openstack image list```
+
+NOTE: I could not access this after using the RC file from the last step. So I re-remoted as the default admin user to get this to work again.
+
+![image](https://github.com/user-attachments/assets/b90f3458-a75c-49b6-a674-ca1876e3c90e)
+
+We can also open the web UI and go to Project->Computer->Images
+
+![image](https://github.com/user-attachments/assets/0cc73864-075d-46aa-b311-92e9b0a4d027)
+
+## Manage Tenant Resources
+
+Create an SSH key pair with ```openstack keypair create --private-key ./newkeypair.pem --type ssh newkeypair```
