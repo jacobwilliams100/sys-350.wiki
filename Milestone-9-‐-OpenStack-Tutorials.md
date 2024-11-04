@@ -243,5 +243,106 @@ You need to complete an extra step to enable multi-domain to get this to work pr
 
 You should now be able to log into the web UI with these credentials
 
+![image](https://github.com/user-attachments/assets/f64e4593-028f-412b-84df-284c28956f02)
 
+Success!
 
+![image](https://github.com/user-attachments/assets/c65798c5-0095-48c6-a1b1-71a92c1e58cb)
+
+## Manage Roles
+
+Roles are used for managing RBAC in OpenStack, for domains and projects. All roles are shared across all domains.
+
+Create a new role "member" with ```microstack.openstack role create _member_```
+
+![image](https://github.com/user-attachments/assets/e0c68568-a78a-4658-887e-9daa3f21ed40)
+
+List all existing roles with ```microstack.openstack role list```
+
+![image](https://github.com/user-attachments/assets/f18872cb-8632-4abf-b966-70ff96db3240)
+
+## Manage Projects
+
+Projects are used to organize resources such as instances and volumes. One domain can have multiple projects inside.
+
+We will create a project "newproject" in the domain "newdomain" with the following command:
+
+```microstack.openstack project create --domain newdomain newproject```
+
+![image](https://github.com/user-attachments/assets/aff2a551-0a70-45f9-818a-3e72836c7944)
+
+To list all projects, do ```microstack.openstack project list --domain newdomain```
+
+![image](https://github.com/user-attachments/assets/db5535d7-d183-4ae0-b6e0-f136df565796)
+
+Back on the web interface, go to Identity->Projects and click "Create Project"
+
+![image](https://github.com/user-attachments/assets/815a5809-a6c2-43af-a3f5-bfedb949b258)
+
+We can create a project this way too
+
+![image](https://github.com/user-attachments/assets/9582ce09-9156-4bbe-b0b0-db092eca2eeb)
+
+## Manage Users and Groups
+
+Users and groups are entities given access to resources within projects and domains (via roles). One domain can contain multiple users and groups.
+
+We will create a new user "newuser" with password "newpassword" within "newdomain" with the command ```microstack.openstack user create --domain newdomain --password newpassword newuser```
+
+![image](https://github.com/user-attachments/assets/971abed8-71bb-4c07-a44a-fdd7a31a83e8)
+
+To list all users in domain "newdomain", run ```microstack.openstack user list --domain newdomain```
+
+![image](https://github.com/user-attachments/assets/29119702-1c0e-425f-a4f8-03da22bbadfa)
+
+We will create a new group "newgroup" in domain "newdomain" with ```microstack.openstack group create --domain newdomain newgroup```
+
+![image](https://github.com/user-attachments/assets/2ee6ef8e-d7e5-4023-a8df-f01b5af0b46d)
+
+To list all groups in the domain "newdomain", ```microstack.openstack group list --domain newdomain```
+
+![image](https://github.com/user-attachments/assets/8f9a5e4f-1ac8-458d-8735-5d3585c0114d)
+
+Switch to the web UI and go to Identity->Users and click "Create User"
+
+![image](https://github.com/user-attachments/assets/18aa1d51-a278-4e92-9671-76831b0b2256)
+
+We can create a user from this screen too.
+
+![image](https://github.com/user-attachments/assets/a38bbe55-c767-457b-9edc-648d5d89f995)
+
+Whether created from the CLI or GUI, you should be able to see the new user "newuser"
+
+![image](https://github.com/user-attachments/assets/14a30101-c367-4683-bf6b-65f683d81aec)
+
+Now go to Identity->Groups and click "Create Group"
+
+![image](https://github.com/user-attachments/assets/5b0cf6c8-60f5-4b11-8802-93c164a2b078)
+
+We can create a group from this screen too.
+
+![image](https://github.com/user-attachments/assets/67dfeda4-6bdc-44a4-8526-0d08ab6a0565)
+
+Whichever way you created "newuser", it should now be visible on this screen.
+
+![image](https://github.com/user-attachments/assets/0486c721-b89d-4a9c-8b85-a458efc38f7c)
+
+## Manage Membership and Assignments
+
+We will add newuser to newgroup on newdomain with the following command:
+
+```microstack.openstack group add user --group-domain newdomain --user-domain newdomain newgroup newuser```
+
+![image](https://github.com/user-attachments/assets/4d89b371-12aa-40ee-8e58-fd6bf7ffc57c)
+
+We will assign the member role to the newgroup group on the newproject project with the following command:
+
+```microstack.openstack role add --project newproject --project-domain newdomain --group newgroup --group-domain newdomain member```
+
+![image](https://github.com/user-attachments/assets/996c1b35-17d0-460e-ab48-89150e7ce337)
+
+Back on the web UI, go to Identity->Groups, and under actions, click "Manage Members"
+
+![image](https://github.com/user-attachments/assets/162cba70-9a56-4a9a-91c3-8dd99ec518f9)
+
+Notice user newuser has been added. Click "Add Users"
