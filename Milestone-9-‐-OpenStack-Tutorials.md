@@ -429,4 +429,4 @@ We can also open the web UI and go to Project->Computer->Images
 
 ## Manage Tenant Resources
 
-Create an SSH key pair with ```openstack keypair create --private-key ./newkeypair.pem --type ssh newkeypair```
+We need to install some things to get this to work properly.
