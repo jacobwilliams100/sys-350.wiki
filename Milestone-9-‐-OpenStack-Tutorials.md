@@ -465,14 +465,66 @@ Back in the web UI, go to Key Pairs in the sidebar and you will see that the key
 
 ## Credentials
 
-Make sure you are already logged in as ```newuser``` 
+I tried a really long time to log in and send commands as "newuser" from the CLI and I couldn't get it to work, issue with certificates. So I will simply proceed as the admin account. But I will show tasks as newuser from the web UI where possible.
 
-We need to repeat the steps from the last section to relog as "newuser"
+## Display Network Topology
 
-![image](https://github.com/user-attachments/assets/7e735a7f-9b9a-4d30-aaa9-3c76737c8417)
+**Neutron** is how microstack handles network resources. It can set up networks, subnets, virtual routers, floating IPs, and security groups for the sake of setting up robust, fully-featured virtual networks for the virtual machines.
 
-![image](https://github.com/user-attachments/assets/33e86ac0-14dd-4dd7-90b9-23b075bdcdd9)
+To display network topology in the web UI, go to Project->Network->Network Topology
 
-![image](https://github.com/user-attachments/assets/1f7319b0-2f3b-42e2-a8d1-d0c0bb9dde1c)
+![image](https://github.com/user-attachments/assets/c3871756-4f85-46c5-9845-cb1585284e8a)
 
+At this moment, we can only see external-network.
 
+## Manage Networks and Subnets
+
+In the CLI, we will create a new network called "newnetwork" with the command:
+
+```microstack.openstack network create newnetwork```
+
+![image](https://github.com/user-attachments/assets/acef28c1-af58-4c1f-83fb-33ea646dd164)
+
+To list all networks, use ```microstack.openstack network list```
+
+![image](https://github.com/user-attachments/assets/b589be77-4fad-4048-b419-5d33d6f298e6)
+
+To create a new subnet "newsubnet" on network "newnetwork", run: 
+
+```microstack.openstack subnet create --network newnetwork --subnet-range 192.168.0.0/24 --allocation-pool start=192.168.0.101,end=192.168.0.200 --dns-nameserver 8.8.8.8 newsubnet```
+
+![image](https://github.com/user-attachments/assets/8d06e208-e186-44aa-aee3-bee44e1a6c80)
+
+To list all subnets, use ```openstack subnet list```
+
+![image](https://github.com/user-attachments/assets/e0216d83-0aa3-4078-953e-72d883497ca6)
+
+On the Web UI, go to Project->Network->Networks and click "Create Network"
+
+![image](https://github.com/user-attachments/assets/3b1eab5b-92c9-47b8-82fd-a22cf089c47e)
+
+We can create a network from here as well.
+
+![image](https://github.com/user-attachments/assets/72d72b79-678a-4e9d-87b4-b7020c803529)
+
+Now go to subnet from the top bar, you can create a subnet from this window as well.
+
+![image](https://github.com/user-attachments/assets/c56ae975-5cc5-464f-a4e0-f2ee54611633)
+
+You define details in the third tab, "Subnet Details"
+
+![image](https://github.com/user-attachments/assets/81b316d9-2a77-4cc5-9b46-018e977d1db4)
+
+## Manage Routers
+
+We will create a new virtual router called "newrouter" with the following command:
+
+```microstack.openstack router create newrouter```
+
+![image](https://github.com/user-attachments/assets/0e108f6c-0566-4790-91d8-73edbc535bbe)
+
+To list all routers, use ```microstack.openstack router list```
+
+![image](https://github.com/user-attachments/assets/f2ab6e87-7f1d-4899-ab4d-752be4fb707d)
+
+We will set "external-network" as the gateway for "newrouter" with ```microstack.openstack router set --external-gateway external-network newrouter```
