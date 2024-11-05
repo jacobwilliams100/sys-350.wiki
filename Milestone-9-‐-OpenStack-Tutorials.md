@@ -465,7 +465,14 @@ Back in the web UI, go to Key Pairs in the sidebar and you will see that the key
 
 ## Credentials
 
-Make sure you are already logged in as ```newuser``` (we did this in the last lab)
+Make sure you are already logged in as ```newuser``` 
 
+We need to repeat the steps from the last section to relog as "newuser"
+
+![image](https://github.com/user-attachments/assets/7e735a7f-9b9a-4d30-aaa9-3c76737c8417)
+
+![image](https://github.com/user-attachments/assets/33e86ac0-14dd-4dd7-90b9-23b075bdcdd9)
+
+![image](https://github.com/user-attachments/assets/1f7319b0-2f3b-42e2-a8d1-d0c0bb9dde1c)
 
 
