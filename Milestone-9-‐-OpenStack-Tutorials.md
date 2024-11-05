@@ -637,4 +637,31 @@ NOTE: I had to manually create newkeypair in here to get this to work
 
 ![image](https://github.com/user-attachments/assets/d7ccf3b0-97c2-4161-9a98-33fda78ba6b8)
 
-![image](https://github.com/user-attachments/assets/332a8e5d-0d72-43ae-9188-cc97cca7c6f6)
+![image](https://github.com/user-attachments/assets/6823d05d-986f-4617-a59a-893add0a3a01)
+
+Launching takes a minute. Wait a second, and then view all instances with ```microstack.openstack server list```
+
+![image](https://github.com/user-attachments/assets/92cbc93c-e933-4479-a6c6-f01ededcfb88)
+
+Notice, the new instances are here.
+
+Now on the Web UI, go to Project->Computer->Instances, click "Launch Instance"
+
+![image](https://github.com/user-attachments/assets/c63a9287-dd2c-4e3f-bd95-a0e29fcfbf2e)
+
+We can create instances from here too! Set these settings and leave the rest default
+
+![image](https://github.com/user-attachments/assets/d86ee11c-0cd6-4ca8-9219-6897ade728cf)
+
+![image](https://github.com/user-attachments/assets/ae1e28d3-ad09-4a6c-8cd8-5b0be646a29e)
+
+![image](https://github.com/user-attachments/assets/d102f50f-d108-49af-8353-a1e6653be92a)
+
+Then click "Launch Instance" It will take a second to spin up the new instances, but they should load after a bit and be available in the Instances page.
+
+![image](https://github.com/user-attachments/assets/0b6a9fd4-9cbb-4b1c-b1a8-fe7cfc3c12c0)
+
+## Associate Floating IP
+
+W
+
