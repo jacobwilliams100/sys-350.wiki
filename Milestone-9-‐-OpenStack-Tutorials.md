@@ -95,7 +95,7 @@ Enter your new password
 
 This is necessary for us to continue managing MicroStack from the command line.
 
-### Adding a new admin
+## Adding a new admin
 
 (go to the "users" menu on the sidebar)
 
