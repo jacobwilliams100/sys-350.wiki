@@ -527,4 +527,114 @@ To list all routers, use ```microstack.openstack router list```
 
 ![image](https://github.com/user-attachments/assets/f2ab6e87-7f1d-4899-ab4d-752be4fb707d)
 
-We will set "external-network" as the gateway for "newrouter" with ```microstack.openstack router set --external-gateway external-network newrouter```
+We will set "external-network" as the gateway for "newrouter" with ```microstack.openstack router set --external-gateway external newrouter```
+
+![image](https://github.com/user-attachments/assets/37d39cf9-ab2e-43bb-b0bc-3b16028f5d21)
+
+To add "newrouter" to "newsubnet", use ```microstack.openstack router add subnet newrouter newsubnet```
+
+![image](https://github.com/user-attachments/assets/dcef963f-dd66-49f7-86b7-a29d35997f25)
+
+Go to the web UI and go to Project->Network->Routers and Click "Create Router"
+
+![image](https://github.com/user-attachments/assets/0c0613d6-623a-4a37-a867-ee216049ff08)
+
+We can create a router from here too.
+
+![image](https://github.com/user-attachments/assets/84214598-ff09-4781-9761-1faf85d86b5d)
+
+It should now be available in Neutron
+
+![image](https://github.com/user-attachments/assets/df93c598-70a4-4bb9-8d78-a39471b93c57)
+
+Click on its name and go to the interfaces tab, and click "Add Interface"
+
+![image](https://github.com/user-attachments/assets/34620c12-a407-482a-bb80-072eacb57d06)
+
+We can use this screen to add newnetwork (with newsubnet) to the router
+
+The new interface should now be in Neutron's database
+
+![image](https://github.com/user-attachments/assets/1358d912-0d4e-4cba-a260-6348d6657215)
+
+![image](https://github.com/user-attachments/assets/f1d17e1e-d13c-49d8-9e1c-584661f68dde)
+
+## Manage Floating IPs
+
+To allocate a floating IP, use the command "microstack.openstack floating ip create external"
+
+![image](https://github.com/user-attachments/assets/0c907675-31b9-44db-a378-e71c62c01a6a)
+
+List all floating IPs with ```microstack.openstack floating ip list```
+
+![image](https://github.com/user-attachments/assets/241f1752-3e8f-4a26-b9c3-b349250020c6)
+
+In the Web UI, go to Project->Network->Floating IPs, click "Allocate IP to Project"
+
+![image](https://github.com/user-attachments/assets/396173a1-0560-4b9d-9767-bfd4e972a90e)
+
+From this screen, you may allocate an IP from a virtual network.
+
+![image](https://github.com/user-attachments/assets/ed4ca2ca-edcd-4f59-b495-988da9e439a5)
+
+It will now be available in the Neutron database.
+
+![image](https://github.com/user-attachments/assets/66c546f1-ea6f-451b-af86-7337b7e61b32)
+
+## Manage Security Groups
+
+We will create a new security group with the command: ```microstack.openstack security group create newsecuritygroup```
+
+![image](https://github.com/user-attachments/assets/9b7a1000-a3e1-4afc-8f79-e615ba1db280)
+
+To list all security groups, use ```microstack.openstack security group list```
+
+![image](https://github.com/user-attachments/assets/5c7440e1-f2d5-4c1e-9eb1-7ced2495cd8c)
+
+We will add a simple rule to the security group with:
+
+```microstack.openstack security group rule create --remote-ip 0.0.0.0/0 --dst-port 22:22 --protocol tcp --ingress newsecuritygroup```
+
+![image](https://github.com/user-attachments/assets/49a7dcea-9264-47f9-9438-32c55ae31794)
+
+To list all rules in the security group, use ```microstack.openstack security group rule list newsecuritygroup```
+
+![image](https://github.com/user-attachments/assets/864a0f59-fc55-4dac-8ba4-2eda57b57ea5)
+
+On the web UI, go to Project->Network->Security Groups and click "Create Security Group"
+
+![image](https://github.com/user-attachments/assets/833265c0-2056-4921-acca-7169b22cd982)
+
+We can create a security group from here too.
+
+![image](https://github.com/user-attachments/assets/c52c876b-ef0d-4ac3-b646-1c3cb9a93fb5)
+
+Notice the list has populated with default rules. Click "Add Rule" to change it up
+
+![image](https://github.com/user-attachments/assets/f4870346-c89b-4372-bb41-64ed91ed2c77)
+
+We can create Security Group rules here too.
+
+![image](https://github.com/user-attachments/assets/fa590b48-e157-412a-95be-bdc4de7e4360)
+
+The new rule should now be visible.
+
+![image](https://github.com/user-attachments/assets/0c59a99a-0c08-4ff5-800c-54c1194cad39)
+
+# 9. Instances
+
+## Credentials
+
+Once again, I cannot get credentials to work properly other than the default admin from the CLI so I will simply use that. I will try to show commands on the web UI as myuser whenever possible.
+
+## Launch Instances
+
+We will create a simple ubuntu-focal instance "newinstance" on "newnetwork" with the following command:
+
+```microstack.openstack --insecure server create --flavor myflavor --image ubuntu-focal --network newnetwork --key-name newkeypair --min 2 --max 2 newinstance```
+
+NOTE: I had to manually create newkeypair in here to get this to work
+
+![image](https://github.com/user-attachments/assets/d7ccf3b0-97c2-4161-9a98-33fda78ba6b8)
+
+![image](https://github.com/user-attachments/assets/332a8e5d-0d72-43ae-9188-cc97cca7c6f6)
