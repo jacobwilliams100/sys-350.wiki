@@ -663,5 +663,83 @@ Then click "Launch Instance" It will take a second to spin up the new instances,
 
 ## Associate Floating IP
 
-W
+We use the following commands to associate a floating IP with newinstance-1
+
+```IP=$(microstack.openstack floating ip list | tail -n 2 | head -n 1 | awk '{print $4}')```
+
+and
+
+```microstack.openstack server add floating ip newinstance-1 $IP```
+
+![image](https://github.com/user-attachments/assets/0e6136e5-58c8-4673-a739-ba2ea2978d28)
+
+![image](https://github.com/user-attachments/assets/3949cd77-a5a5-4a57-9b32-c6b49a90ebda)
+
+On the Web UI, go to Project->Compute->Instances and for newinstance-1, go to Actions->Associate Floating IP
+
+![image](https://github.com/user-attachments/assets/4753eb74-ad48-4ec5-9975-8d52f2298757)
+
+From here, you can associate a floating IP Address with an instance
+
+![image](https://github.com/user-attachments/assets/727b2013-bdf9-48c0-bb14-4dd74be67ea2)
+
+Notice, newinstance-1 now has this IP address
+
+![image](https://github.com/user-attachments/assets/7258989c-6aed-4289-a8dc-91c0da09ca39)
+
+## Attach Security Group
+
+Before we do anything with SSH, we must narrow down the default permissions of the key newkeypair.pem. Do this with: ```chmod 0400 newkeypair.pem```
+
+![image](https://github.com/user-attachments/assets/000e882e-add6-4f19-9fb6-2000bcac3d0c)
+
+To attempt SSH into the instance, use:
+
+```IP=$(microstack.openstack floating ip list | tail -n 2 | head -n 1 | awk '{print $4}')```
+
+and
+
+```ssh -i ~/Downloads/newkeypair.pem -o ubuntu@$IP```
+
+![image](https://github.com/user-attachments/assets/4bd12d56-b264-4058-bcf7-4212fe7b159a)
+
+For some reason it worked perfectly the first time, which shouldn't be true because the default security group does not allow ingress SSH. This may be because we are the admin user. So we will pretend it failed and make the required changes to the security group.
+
+Run: ```microstack.openstack server add security group newinstance-1 newsecuritygroup```
+
+![image](https://github.com/user-attachments/assets/936df0f6-ab4d-4ea3-ace5-e333f1de3d91)
+
+Open the web UI and go to Project->Computer->Instances and for newinstance-1, go to Actions->Edit Security Groups
+
+![image](https://github.com/user-attachments/assets/a63410c9-4b89-4a05-b806-0fb0ac2d7311)
+
+We will add newsecuritygroup from All Security Groups and Save.
+
+![image](https://github.com/user-attachments/assets/3206ae42-ffeb-495b-9c4b-e07f149f7199)
+
+## Access Instances
+
+Try again to SSH into newinstance-1
+
+![image](https://github.com/user-attachments/assets/3254bf55-0aa0-499c-947c-771ed793748e)
+
+It worked!
+
+Disconnect with ```exit```
+
+![image](https://github.com/user-attachments/assets/795bd52b-1d00-4a98-80d3-397802119e51)
+
+## Delete Instances
+
+To delete newinstance-2, use ```microstack.openstack server delete newinstance-2```
+
+![image](https://github.com/user-attachments/assets/427ca7b9-f061-46b3-8148-f3142bc86940)
+
+In the Web UI, go to Project->Computer->Instances and for myinstance-1, go to Actions->Delete Instance
+
+![image](https://github.com/user-attachments/assets/284d7228-bd11-44e1-83d3-383949a4f74d)
+
+I deleted both of them and now they are gone.
+
+![image](https://github.com/user-attachments/assets/d5121d66-affb-4c54-99ee-8020236a237d)
 
