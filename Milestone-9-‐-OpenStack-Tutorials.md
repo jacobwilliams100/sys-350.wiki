@@ -743,3 +743,6 @@ I deleted both of them and now they are gone.
 
 ![image](https://github.com/user-attachments/assets/d5121d66-affb-4c54-99ee-8020236a237d)
 
+# Reflection
+
+I thought this was a pretty good way to learn about The basic functionality of OpenStack. It contained a decent theoretical explanation of the different services that allow OpenStack to function properly. However, it is clear that these tutorials do not 100% carry over to MicroStack, and at times I felt like I was fighting the program to complete tasks that seemed like they should have been simple. Examples of this include changing CLI user with OpenRC files and enabling multi-domain support. I think that Ubuntu should create a version of this tuorial for MicroStack specifically. Lastly, I enjoyed learning about how to handle virtualization tasks from a command line interface (as opposed to vCenter's GUI) because it opens the potential for shell scripting.
