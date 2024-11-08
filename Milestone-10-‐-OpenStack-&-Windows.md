@@ -90,5 +90,143 @@ Then create a new volume
 
 ![image](https://github.com/user-attachments/assets/e9f38ca0-116c-4479-adca-2e740bc90037)
 
+You need to "Customize configuration before install"
 
+![image](https://github.com/user-attachments/assets/f0075d1f-05ac-4487-8c3a-0e1b0408ae1f)
+
+Change the SATA Disk 1 Disk Bus to ```VirIO```
+
+![image](https://github.com/user-attachments/assets/554afd43-34da-4d73-a994-010f54d1a454)
+
+Make sure SATA CDROM 1 points to The Server2019 iso
+
+![image](https://github.com/user-attachments/assets/7c76ae1f-da43-44dc-a132-23923acfe799)
+
+And add another "SATA CDROM 2" that points to ```virtio-win.iso```
+
+![image](https://github.com/user-attachments/assets/83ab7a53-68fb-47df-b343-8c89255ab88d)
+
+Set your NIC's device model to VirtIO
+
+![image](https://github.com/user-attachments/assets/cf863536-57c5-4bf2-b6f3-112e808c2793)
+
+Now you may go ahead and start the installation
+
+![image](https://github.com/user-attachments/assets/8113cb8e-5c1b-467d-9021-f0785d91dfc0)
+
+We want Standard (Desktop Experience)
+
+![image](https://github.com/user-attachments/assets/d0d7fbbf-5d77-41b7-86c4-3530754a3ff9)
+
+When you get to the storage page, rescan, look for driver, and pick 2k19
+
+![image](https://github.com/user-attachments/assets/c05bccae-7b95-4950-86eb-662a9c855e95)
+
+Install on the 25GB drive we created earlier
+
+![image](https://github.com/user-attachments/assets/0ce9bd29-e3dd-4bdf-8890-ea1166df86bb)
+
+This will take a few minutes.
+
+![image](https://github.com/user-attachments/assets/321dd051-6a08-41b8-90cc-aa6fcf1781a2)
+
+If it resets properly, then it worked. Go ahead and set a password.
+
+![image](https://github.com/user-attachments/assets/b9e1bd03-d06d-4616-a2e9-21f01063ae57)
+
+Install the VirIO drivers using CD Drive E
+
+![image](https://github.com/user-attachments/assets/bac24f2f-29fc-45d7-8385-1428a1b2ff07)
+
+You should now be able to get online
+
+![image](https://github.com/user-attachments/assets/d9b252d8-3b80-4034-a89e-9a94e7b2f51d)
+
+Now open admin powershell and do ```sconfig```
+
+Set time to EST
+
+![image](https://github.com/user-attachments/assets/51ae63fb-d39f-4cba-96c7-aed2529414bd)
+
+Normally we would want to update the OS now but we will put this off til after the lab and run it overnight in case it takes forever.
+
+Set updates to manual
+
+![image](https://github.com/user-attachments/assets/3800da25-a9a4-4dd1-91c2-1e0f21db8700)
+
+Still in powershell, run ```Enable-NetFirewallRule -name RemoteDesktop-UserMode-In-TCP``` to configure RDP execution policy
+
+and execution policy with ```Set-ExecutionPolicy Unrestricted```
+
+![image](https://github.com/user-attachments/assets/6a139243-b08b-47b6-91bf-0d20ec00e42d)
+
+Now enable Remote Desktop by going to Control Panel->search "remote"->Allow remote access to your computer
+
+select "Allow remote connections to this computer" and uncheck "Allow connections only from..."
+
+![image](https://github.com/user-attachments/assets/6603d5d4-8d36-464a-b2f0-9f24eb512a37)
+
+Install virtio-win-guest-tools from Disc E
+
+![image](https://github.com/user-attachments/assets/93113474-1a05-423c-963a-1ac26e17acbe)
+
+Now download and install Google Chrome (it is located on the fileserver at http://192.168.3.185/files)
+
+![image](https://github.com/user-attachments/assets/e5d69908-5a01-499f-b102-a54819892bf0)
+
+Run CloudBase Init, downloading the installer from ```https://cloudbase.it/downloads/CloudbaseInitSetup_Stable_x64.msi```
+
+![image](https://github.com/user-attachments/assets/c27e6f04-dc18-45f4-8a13-ea803dacc217
+
+![image](https://github.com/user-attachments/assets/2710585a-b447-40ce-8d5d-7b12b5825214)
+
+Make sure to set the Serial Port to COM1 and enable run cloudbase-init services as localsystem
+
+![image](https://github.com/user-attachments/assets/1aca5000-5926-4170-b065-ea4b98fdcdaa)
+
+Then go ahead and install
+
+When it's done, check both boxes and click "Finish"
+
+![image](https://github.com/user-attachments/assets/4f66305f-4dd5-4802-ae29-f3da2ab2aa08)
+
+## Image Import into Openstack
+
+When the VM shuts down, we must make some changes in OpenStack
+
+Log in, go to Networks, create a new network called ```sys350``` 
+
+![image](https://github.com/user-attachments/assets/d3b2e7bb-7084-4dc8-aa4a-af2f56f9b7d0)
+
+Create a subnet with the same name, and pick a range of IP addresses and a gateway
+
+![image](https://github.com/user-attachments/assets/228e8dea-a12e-4544-9d30-732ae34d024a)
+
+Enable DHCP
+
+![image](https://github.com/user-attachments/assets/e1cf5f24-c0d1-4abe-a384-ac6ea778a0c8)
+
+Assign the sys350 subnet to test-router
+
+![image](https://github.com/user-attachments/assets/df6454fb-0383-45c8-865d-b75f7645d501)
+
+Go to Compute->Key Pairs and Create Key Pair, call it sys350 and download the .pem file
+
+![image](https://github.com/user-attachments/assets/6033bc76-e8d1-4ab9-be58-cdb0190e7cfd)
+
+![image](https://github.com/user-attachments/assets/fed12b7c-ccac-4d28-8686-c313927e7793)
+
+Go to Network->Security Groups and Create Security Group, name it sys350securitygroup
+
+![image](https://github.com/user-attachments/assets/8e121bd9-bccc-454e-a713-e55eee0a55b8)
+
+Add Rules for SSH, RDP, ICMP
+
+![image](https://github.com/user-attachments/assets/647c26a7-c49b-4564-8dee-771836c410df)
+
+Create new floating IPs via the command line for our new system to use with ```microstack.openstack --insecure floating ip create external```
+
+![image](https://github.com/user-attachments/assets/b63583b1-dc6e-498f-870d-82c2c268ebb3)
+
+Copy /var/lib/libvirt/images/win2k19.img to /home/jake/Desktop
 
