@@ -82,5 +82,13 @@ Pick "Select or create Custom Storage" and Manage
 
 ![image](https://github.com/user-attachments/assets/f29b9f27-1724-46c3-9dff-ec5da3c964e4)
 
-Then 
+Then create a new volume
+
+![image](https://github.com/user-attachments/assets/60813b1a-8905-48ea-99c5-5099135e8289)
+
+"raw" format, 25GB
+
+![image](https://github.com/user-attachments/assets/e9f38ca0-116c-4479-adca-2e740bc90037)
+
+
 
