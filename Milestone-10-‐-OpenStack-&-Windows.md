@@ -228,5 +228,9 @@ Create new floating IPs via the command line for our new system to use with ```m
 
 ![image](https://github.com/user-attachments/assets/b63583b1-dc6e-498f-870d-82c2c268ebb3)
 
-Copy /var/lib/libvirt/images/win2k19.img to /home/jake/Desktop
+Copy /var/lib/libvirt/images/win2k19.img to /home/jake/Desktop, then remove protections from it with ```sudo chmod 777 win2k19.img```
+
+![image](https://github.com/user-attachments/assets/1a35278f-7393-4380-9ecd-410e96e53fcf)
+
+Upload win2k19.img, make it public, minimum Disk/RAM is 0
 
