@@ -232,5 +232,25 @@ Copy /var/lib/libvirt/images/win2k19.img to /home/jake/Desktop, then remove prot
 
 ![image](https://github.com/user-attachments/assets/1a35278f-7393-4380-9ecd-410e96e53fcf)
 
-Upload win2k19.img, make it public, minimum Disk/RAM is 0
+Import the image into openstack with:
+
+```sudo microstack.openstack --insecure image create --disk-format raw --min-disk 0 --min-ram 0 win2k19.img --public winsrv2019```
+
+![image](https://github.com/user-attachments/assets/a4dc04b8-a327-44ef-9a15-6a0a2e37135d)
+
+Create new flavor "mediumbigsys350" matching specs from earlier with ```microstack.openstack --insecure flavor create --ram 4096 --disk 30 --vcpus 2 mediumbigsys350```
+
+![image](https://github.com/user-attachments/assets/02282c5f-8e71-4de3-9d5f-b53dd41b2869)
+
+Now launch a new instance using the winsrv2019 image and mediumbigsys350 flavor with the following command:
+
+```microstack.openstack --insecure server create --flavor mediumbigsys350 --image winsrv2019 --network sys350 --key-name sys350 sys350-server19instance```
+
+![image](https://github.com/user-attachments/assets/4f64fc76-1d58-4ba4-90bd-60ca510915eb)
+
+The new instance should now be available in the web UI under "Instances"
+
+Now add the instance to the security group with:
+
+```microstack.openstack --insecure server add security group sys350-server19instance sys350securitygroup```
 
