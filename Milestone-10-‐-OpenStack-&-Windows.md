@@ -244,7 +244,7 @@ Create new flavor "mediumbigsys350" matching specs from earlier with ```microsta
 
 Now launch a new instance using the winsrv2019 image and mediumbigsys350 flavor with the following command:
 
-```microstack.openstack --insecure server create --flavor mediumbigsys350 --image winsrv2019 --network sys350 --key-name sys350 sys350-server19instance```
+```microstack.openstack --insecure server create --flavor mediumbigsys350 --image winsrv2019 --network sys350 --key-name sys350 sys350-serverinstance```
 
 ![image](https://github.com/user-attachments/assets/4f64fc76-1d58-4ba4-90bd-60ca510915eb)
 
@@ -252,5 +252,20 @@ The new instance should now be available in the web UI under "Instances"
 
 Now add the instance to the security group with:
 
-```microstack.openstack --insecure server add security group sys350-server19instance sys350securitygroup```
+```microstack.openstack --insecure server add security group sys350-serverinstance sys350securitygroup```
+
+![image](https://github.com/user-attachments/assets/3d7018cf-8c21-4993-b670-4e4322a91d6d)
+
+And as we can see in the Web UI, sys350securitygroup has been assigned to sys350-serverinstance
+
+Add the floating IP from earlier to sys350-serverinstance with ```microstack.openstack --insecure server add floating ip sys350-serverinstance 10.20.20.214```
+
+![image](https://github.com/user-attachments/assets/0eb0d99c-f176-4897-81b7-7f8f15837598)
+
+As we can see, it is now attached in the Instances screen of the web UI
+
+![image](https://github.com/user-attachments/assets/b415250f-c5db-4309-9fe8-70da0f9df722)
+
+We can now open the instance in the web GUI
+
 
