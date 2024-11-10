@@ -318,4 +318,3 @@ It works!
 ** a ping to the floating IP of your Server19 instance
 and a partridge in a pear tree (doesn’t count towards grade)
 
-![image](https://github.com/user-attachments/assets/d6104cc6-439a-4e76-9c4d-05e5dfe405ed)
