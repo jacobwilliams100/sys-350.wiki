@@ -277,13 +277,9 @@ ctrl+alt+delete, set a new password if asked
 Now for Testing...
 
 ## Deliverable 2: Provide a screenshot that shows:
-
 * Instance page with sys350 Server 19 instance Active
-
 * Instance created with your customized flavor and keypair
-
 * Fixed and floating IP address allocated to the instance
-
 * Terminal open to show you are on your Ubuntu with your name & super’s unique IP
 
 ![image](https://github.com/user-attachments/assets/294c938e-edde-4543-9684-bb4c2ffd3c90)
@@ -316,5 +312,10 @@ It works!
 * A terminal window on your Ubuntu host (superX) showing:
 ** your Freeman IP address
 ** a ping to the floating IP of your Server19 instance
-and a partridge in a pear tree (doesn’t count towards grade)
+* and a partridge in a pear tree (doesn’t count towards grade)
 
+![image](https://github.com/user-attachments/assets/0c7a01ac-073e-4059-bfcf-6288ad7f4e20)
+
+## Description of Networking
+
+In this lab, we used Microstack to create a virtual network for the windows server VM to connect to the host machine and the outside internet. This
