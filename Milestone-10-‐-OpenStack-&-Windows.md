@@ -298,3 +298,24 @@ Now install Remmina RDP client with ```sudo apt install remmina```
 
 start up remmina by simply typing ```remmina```
 
+We add the Administrator user with password from earlier, floating IP, port 3389
+
+![image](https://github.com/user-attachments/assets/ea8c0502-115f-4595-a5ac-2e4ecf20c474)
+
+It works!
+
+![image](https://github.com/user-attachments/assets/28f79d85-dbdc-4638-a6a8-c24ed80fa16d)
+
+## Deliverable 4.  Provide a big happy screenshot similar to the one below that shows:
+* All Instance details
+* security groups, the two ip addresses
+* A remmina session to your instance 
+* Show the remmina connections ip address
+* A ping from your Windows Server to your Ubuntu host (superX)
+* A ping from your Windows Server to the internet
+* A terminal window on your Ubuntu host (superX) showing:
+** your Freeman IP address
+** a ping to the floating IP of your Server19 instance
+and a partridge in a pear tree (doesn’t count towards grade)
+
+![image](https://github.com/user-attachments/assets/d6104cc6-439a-4e76-9c4d-05e5dfe405ed)
