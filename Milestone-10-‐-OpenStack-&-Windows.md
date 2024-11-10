@@ -266,6 +266,35 @@ As we can see, it is now attached in the Instances screen of the web UI
 
 ![image](https://github.com/user-attachments/assets/b415250f-c5db-4309-9fe8-70da0f9df722)
 
-We can now open the instance in the web GUI
+We can now open the instance in the web GUI-
 
+I had a lot of trouble with getting this page to load. I kept getting "The connection was reset". To solve this, I restarted the spiceworks service with ```sudo snap restart microstack.nova-spicehtml5proxy```
+
+ctrl+alt+delete, set a new password if asked
+
+![image](https://github.com/user-attachments/assets/5484e8fe-0d88-4dfb-a9c9-2d861d9cb384)
+
+Now for Testing...
+
+## Deliverable 2: Provide a screenshot that shows:
+
+* Instance page with sys350 Server 19 instance Active
+
+* Instance created with your customized flavor and keypair
+
+* Fixed and floating IP address allocated to the instance
+
+* Terminal open to show you are on your Ubuntu with your name & super’s unique IP
+
+![image](https://github.com/user-attachments/assets/294c938e-edde-4543-9684-bb4c2ffd3c90)
+
+## Deliverable 3: Provide a screenshot that shows your instance and floating IP along with successful ping to the floating IP
+
+![image](https://github.com/user-attachments/assets/09050408-fc1b-4b0a-851c-6326f031ddcd)
+
+NOTE: you will need to enable response to ping in sconfig if you didn't before. Not difficult.
+
+Now install Remmina RDP client with ```sudo apt install remmina```
+
+start up remmina by simply typing ```remmina```
 
