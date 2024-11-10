@@ -1,6 +1,6 @@
 Builds off lab 8
 
-# Prerequisites
+## Prerequisites
 
 We must Enable IP Forwarding
 
@@ -318,4 +318,14 @@ It works!
 
 ## Description of Networking
 
-In this lab, we used Microstack to create a virtual network for the windows server VM to connect to the host machine and the outside internet. This
+In this lab, we used Microstack to create a virtual network for the windows server VM to connect to the host machine and the outside internet. We can get an idea of this by looking at the Network Topology Page on Openstack's web UI.
+
+![image](https://github.com/user-attachments/assets/118aad7a-14fc-4bc2-b4a6-2b7fe4670a86)
+
+We can ignore the test network, it's unrelated to this lab. The sys350 virtual network connects the VM sys350-serverinstance to the test-router virtual router. test-router, in turn, connects to another virtual network "internal". sys350-serverinstances possesses a floating IP (10.20.20.214) on "external" as a type of virtual IP for hosts outside of the sys350 virtual network to reach it. The "external" network uses the ESXi host (running Ubuntu) as its gateway, which is why we can ping the virtual IP from it. Since the ESXi host is connected to the internet via the room gateway, the external and sys350 networks within it may use it to reach the internet.
+
+## Reflection
+
+Overall, I enjoyed this lab. It felt like a bit of a workaround compared to the relatively painless process of creating a Windows VM on VCenter. It relies on so much middleware to get going, and even then, not everything worked as expected (for example, CloudBase did not initialize properly so I had to create a new password on login). However, unlike VCenter, once it got going, it did so reliably, no more disconnecting every minute. I like that it is perfectly viable to use OpenStack from both the CLI and web UI interfaces. Sometimes when I could not get something to work on one interface, I would try it on the other and it would work for some reason. 
+
+I encountered two major issues during this lab but I was able to troubleshoot both of them. The first came when I was unable to load the Spice JavaScript Client from the OpenStack web UI. I do not know what was causing the issue, but simply restarting the microstack.nova-spicehtml5proxy service seemed to solve it. The other issue was that I could not ping the Server2019 VM from my ESXi host. This is an issue that I learned about in SYS-265; Windows Server does not automatically respond to pings, you need to enable it under remote settings in sconfig.
