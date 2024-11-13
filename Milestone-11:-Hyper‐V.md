@@ -1,4 +1,4 @@
-## Booting the ISO
+# Booting the ISO
 
 Start by downloading ```en-us_windows_server_2019_x64_dvd_f9475476.iso``` from ```http://192.168.3.185/files/```
 
@@ -13,6 +13,8 @@ These settings are fine:
 Once its done, plug it into your SuperMicro and use IPMI to access iKVM to boot from the drive
 
 ![{D621C231-9743-4CB0-97D2-71FD29160F29}](https://github.com/user-attachments/assets/b54712db-e7a2-43bc-88cf-41f98893e382)
+
+# Installing Server 2019
 
 Initiate the Windows Server 2019 install, choose DataCenter (Desktop Experience)
 
@@ -102,5 +104,41 @@ Change nat's IP to static ```172.25.96.1```
 
 Your Local Server page should look something like this now:
 
+## Deliverable 1.  Provide a screenshot similar to the one below.
+
 ![image](https://github.com/user-attachments/assets/34db25aa-f3f6-4bf7-af2d-3b84c819cb60)
+
+# Installing Windows Admin Center - ‘WAC’
+
+(Also explored in [SEC-440 Lab - Windows Admin Center](https://github.com/jacobwilliams100/sec-440/wiki/Lab-%E2%80%90-Windows-Admin-Center))
+
+First, download and install Google Chrome from ```192.168.3.185/files```
+
+![{6B943AC3-9657-4FFC-8F29-56416E850CFA}](https://github.com/user-attachments/assets/e41cc0b0-6ec1-405e-91db-e29381a2847a)
+
+Then use it to download Windows Admin Center from ```https://aka.ms/WACDownload```
+
+![{DCACC42E-42DA-4331-94E6-9C8E62D23041}](https://github.com/user-attachments/assets/5fa2a33f-2419-4164-b723-0c6f72007db2)
+
+run it to install WAC
+
+![{471C147D-DBD1-4B07-9606-77CF0E30DF90}](https://github.com/user-attachments/assets/f3e26b21-f515-4cc5-aaa4-ba35a2820def)
+
+Default settings are fine
+
+![{CFE20E42-00D3-4A2A-8A56-566DE40547BB}](https://github.com/user-attachments/assets/b74d12af-7a1d-4638-9396-0ed9d56fc623)
+
+Go to the provided IP in chrome and log in with the OS' admin credentials
+
+![{EBB7FD27-DA6E-4091-BB71-059B91B27237}](https://github.com/user-attachments/assets/cc4fc372-9b15-4277-8378-6e599f3dddeb)
+
+Install the **Virtual Machines and Switches** extension by going to Settings (wheel in upper right corner)->Gateway->Extensions->Available extensions (if you don't already have it installed, I did for some reason)
+
+Once its installed, go back to the dashboard, click "Super-##" scroll down in the sidebar, and click "Virtual Machines" (at the bottom)
+
+## Deliverable 2.  Provide a screenshot similar to the one below that illustrates that you have installed WAC and the extensions.
+
+![image](https://github.com/user-attachments/assets/79b0be11-5d2a-4362-ad05-0eb12dd6f474)
+
+# HyperV VMs
 
