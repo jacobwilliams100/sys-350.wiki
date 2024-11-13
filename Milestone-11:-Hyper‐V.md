@@ -48,7 +48,7 @@ Click "Add Features"
 
 Next, Next, Next
 
-Check to create a virtual switch for the one network adapter you should have
+~~Check to create a virtual switch for the one network adapter you should have~~ This should not actually be checked, this caused me problems later
 
 ![{D909EBDA-ACBA-4C41-AF18-50FB41CF4638}](https://github.com/user-attachments/assets/ac980a15-26a9-4d01-a905-cafccd6d95e8)
 
@@ -70,7 +70,7 @@ Open "Virtual Switch Manager" on the right pane
 
 ![image](https://github.com/user-attachments/assets/0e2cd28a-486a-4549-9474-734093dac971)
 
-Rename the existing Virtual Switch (created during Hyper-V setup) to "Hyper-V WAN"
+~~Rename the existing Virtual Switch (created during Hyper-V setup) to "Hyper-V WAN"~~ Create a new virtual switch and assign it to ```Ethernet```'s hardware interface
 
 ![{2FD38C73-33DD-4C6D-AD60-C78F70E2D5A7}](https://github.com/user-attachments/assets/777b9ffc-7f24-47b1-9e09-2d9a723c4fc2)
 
@@ -78,6 +78,7 @@ And create a new one (internal switch) called "LAN-INTERNAL"
 
 ![{DB78D319-182C-43CA-A5BD-697953116209}](https://github.com/user-attachments/assets/a539bbb7-f27f-4bc2-bc93-6ef03800afc4)
 
+And one more (internal switch) called "nat"
 
 Now, go back to **Server Manager** and click **Local Server** in the left pane
 
@@ -91,9 +92,15 @@ From here...
 
 ![{1464AC2F-47DF-4D9A-B3B4-8ADA607D8C51}](https://github.com/user-attachments/assets/0b3096da-ea02-4d71-b830-57c294a081d7)
 
-* Change vEthernet (Hyper-V WAN)'s IP to static ```192.168.3.29``` (your pf-350x
-eth0 address)
+* Change vEthernet (Hyper-V WAN)'s IP to static ```192.168.3.29``` (your pf-350x eth0 address)
 
 ![{0F2C755A-01AE-470F-9EF0-D6DE446AB838}](https://github.com/user-attachments/assets/b4dd9981-7650-47de-9559-664e21932416)
 
+Change nat's IP to static ```172.25.96.1```
+
+![{8FC9FC49-1643-4FDB-887B-A6E50D50C5E2}](https://github.com/user-attachments/assets/56bddb03-7baf-48fa-b7f3-b0bf962aa3b3)
+
+Your Local Server page should look something like this now:
+
+![image](https://github.com/user-attachments/assets/34db25aa-f3f6-4bf7-af2d-3b84c819cb60)
 
