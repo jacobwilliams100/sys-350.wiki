@@ -172,3 +172,42 @@ Put it on Hyper-V WAN initially
 
 ![{00081FAA-900D-4FCB-B6E1-141A2B3F2A36}](https://github.com/user-attachments/assets/be9e2788-7960-4595-a993-1fcbfc5f13cf)
 
+For operating system, choose the pfense iso we downloaded earlier
+
+![image](https://github.com/user-attachments/assets/70f78278-43d6-43b3-9104-0d8e7eae2425)
+
+Finish for now
+
+![image](https://github.com/user-attachments/assets/f47616d4-9517-4325-8fd0-2b916417253b)
+
+### Additional config 
+
+Rclick fw-super-## and go to "settings"
+
+Add Hardware, Network Adapter
+
+![image](https://github.com/user-attachments/assets/41e5bff5-dab4-4bc9-9655-8bd135e9465d)
+
+Put it on LAN-INTERNAL
+
+![image](https://github.com/user-attachments/assets/bec89370-2cd3-4a1b-bdaf-f6f9d7a43a49)
+
+Go to Security, uncheck "Enable Secure Boot"
+
+![image](https://github.com/user-attachments/assets/987692ac-7010-461f-af66-f1962f2a7b3b)
+
+## VM2- Windows 11
+
+We will be creating a second VM, running Windows 11. Use Chrome to download ```	en-us_windows_11_consumer_editions_version_23h2_updated_oct_2024_x64_dvd_4728d672.iso``` from ```185.168.3.185/files/```
+
+![image](https://github.com/user-attachments/assets/91c7c1a7-d495-47c1-a810-b90b4c98dba1)
+
+Follow the previous steps to create a VM of it called "WinDev2022Eval"
+
+Give it 4GB RAM
+
+![image](https://github.com/user-attachments/assets/885810dc-6cd4-482c-af23-62d24f7c6672)
+
+Only connect it to LAN-INTERNAL
+
+![image](https://github.com/user-attachments/assets/a2cc7bd5-45c7-4c61-a262-558e479c19e9)
