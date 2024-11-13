@@ -142,3 +142,33 @@ Once its installed, go back to the dashboard, click "Super-##" scroll down in th
 
 # HyperV VMs
 
+We will be creating a pfSense VM in Hyper-V
+
+Download ```pfSense-CE-2.7.2-RELEASE-amd64.iso``` from ```192.168.3.185/files/```
+
+![image](https://github.com/user-attachments/assets/f84993f1-8966-49c4-be37-6805460d1dd0)
+
+Back in Hyper-V Manager, go to SUPER-##, Actions->New->Virtual Machine
+
+![image](https://github.com/user-attachments/assets/a31739d6-0079-4026-a3ca-02241665da3d)
+
+Default location is fine, name it "fw-super-19"
+
+![{0F17FE23-4164-46B3-93CA-33B2CCD582AF}](https://github.com/user-attachments/assets/731d1979-0da2-4d31-bb19-f201e6d7a7a9)
+
+Pick gen 2
+
+![{C74F3A1C-3C42-4D50-8CAE-7AC662473EB2}](https://github.com/user-attachments/assets/2ff1c3d6-dc95-42a9-ac1c-c03102260668)
+
+1GB RAM is fine
+
+![{B370C799-43C7-4242-A17B-D6345044770F}](https://github.com/user-attachments/assets/2dd1b774-5f83-4878-aa7f-cdddb3f8a081)
+
+Put it on Hyper-V WAN initially
+
+![{88261119-613D-4824-8024-75C171DC1332}](https://github.com/user-attachments/assets/b891f823-0661-49c6-8dd9-9c4d1d728161)
+
+30GB is good
+
+![{00081FAA-900D-4FCB-B6E1-141A2B3F2A36}](https://github.com/user-attachments/assets/be9e2788-7960-4595-a993-1fcbfc5f13cf)
+
