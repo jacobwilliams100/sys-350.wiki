@@ -26,7 +26,74 @@ May take a little while
 
 ![{552C6910-A0EE-4215-B75C-B905C62C2126}](https://github.com/user-attachments/assets/06044bbd-e827-4213-a7ca-c6153df14b51)
 
+If your SuperMicro is still plugged in from the previous labs, only "Ethernet" should be connected & active
+
+![{9D08B46B-1307-4E3B-9AAF-B4AB33D2D796}](https://github.com/user-attachments/assets/564cd3c3-bc1d-4cdd-b0b9-49d4e5f759e9)
+
 Configuring Network settings with ```sconfig```
 
 ![{1B9F4D30-7B04-4E59-BC72-C9AFA3ACA397}](https://github.com/user-attachments/assets/7e0d6ed9-51ae-4b22-8c6c-e755675c51b5)
+
+also, change the hostname to SUPER-## where ## is your SuperMicro number
+
+### Installing Hyper-V
+
+Once your installation is ready-to-go, open **Server Manager** and go to Manage->Add Roles and Features
+
+Continue through defaults until you get to the **Server Roles** screen and check **Hyper-V** 
+
+![{EC085856-3703-4B2B-A03E-F221B79FD731}](https://github.com/user-attachments/assets/18769fcc-7c00-4835-b541-17f30c957953)
+
+Click "Add Features"
+
+Next, Next, Next
+
+Check to create a virtual switch for the one network adapter you should have
+
+![{D909EBDA-ACBA-4C41-AF18-50FB41CF4638}](https://github.com/user-attachments/assets/ac980a15-26a9-4d01-a905-cafccd6d95e8)
+
+Ignore the Migration screen, Next
+
+Leave the "Default Stores" how they are, Next
+
+and check restart and "Install"
+
+![{77E101F4-470D-44BA-8E6B-1C3F30647F69}](https://github.com/user-attachments/assets/e25c3bc3-d898-4c4e-939d-524705eccbd3)
+
+It will restart during the install process, this is normal.
+
+### Virtual Switches
+
+When you get back in, open **Hyper-V Manager** in the start menu
+
+Open "Virtual Switch Manager" on the right pane
+
+![image](https://github.com/user-attachments/assets/0e2cd28a-486a-4549-9474-734093dac971)
+
+Rename the existing Virtual Switch (created during Hyper-V setup) to "Hyper-V WAN"
+
+![{2FD38C73-33DD-4C6D-AD60-C78F70E2D5A7}](https://github.com/user-attachments/assets/777b9ffc-7f24-47b1-9e09-2d9a723c4fc2)
+
+And create a new one (internal switch) called "LAN-INTERNAL"
+
+![{DB78D319-182C-43CA-A5BD-697953116209}](https://github.com/user-attachments/assets/a539bbb7-f27f-4bc2-bc93-6ef03800afc4)
+
+
+Now, go back to **Server Manager** and click **Local Server** in the left pane
+
+![{054C341A-915A-481B-A947-2F75383A9CCB}](https://github.com/user-attachments/assets/f21bf6eb-3c08-4fca-8941-f912e70e3da2)
+
+From here...
+
+* Change the hostname to "Super-##" if you haven't yet
+
+* Enable Remote Desktop
+
+![{1464AC2F-47DF-4D9A-B3B4-8ADA607D8C51}](https://github.com/user-attachments/assets/0b3096da-ea02-4d71-b830-57c294a081d7)
+
+* Change vEthernet (Hyper-V WAN)'s IP to static ```192.168.3.29``` (your pf-350x
+eth0 address)
+
+![{0F2C755A-01AE-470F-9EF0-D6DE446AB838}](https://github.com/user-attachments/assets/b4dd9981-7650-47de-9559-664e21932416)
+
 
