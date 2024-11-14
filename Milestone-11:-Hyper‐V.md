@@ -76,10 +76,9 @@ Open "Virtual Switch Manager" on the right pane
 
 ![{2FD38C73-33DD-4C6D-AD60-C78F70E2D5A7}](https://github.com/user-attachments/assets/777b9ffc-7f24-47b1-9e09-2d9a723c4fc2)
 
-EDIT: you must also uncheck "Allow Management operating system to share this network adapter
+EDIT: you must also uncheck "Allow Management operating system to share this network adapter"
 
 ![image](https://github.com/user-attachments/assets/05ea7203-2810-40bb-8edb-0747bf1a7d78)
-
 
 And create a new one (internal switch) called "LAN-INTERNAL"
 
@@ -257,7 +256,7 @@ EDIT: I decided to change the LAN subnet from 172.25.96.x to 10.0.17.x because I
 
 ```hn1``` should be LAN
 
-Use your network assignments from the spreadsheet
+Use your network assignment from the spreadsheet, your pf-350x eth0
 
 ### Setting up WinDev2022Eval
 
@@ -276,3 +275,7 @@ Once you get in, if it tells you to connect to a network, open a command prompt 
 If you configured the pfSesne firewall right, you should instantly be given an IP configuration on LAN-INTERNAL from DHCP. Otherwise, you will need to configure it manually
 
 ![image](https://github.com/user-attachments/assets/837099ee-9cc8-44e0-9ef8-1974be43d401)
+
+## Deliverable 3.  Provide a screenshot that shows connectivity from INTERNAL->WAN->GOOGLE Similar to the one below.
+
+![image](https://github.com/user-attachments/assets/89c60702-3042-40b8-a4a5-81ddb039b7ba)
