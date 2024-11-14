@@ -271,3 +271,7 @@ Will take some time
 ![image](https://github.com/user-attachments/assets/59da71b3-7d8b-46e6-8b3a-bf4427f86651)
 
 Once you get in, if it tells you to connect to a network, open a command prompt with Shift+F10 and enter the command ```OOBE\BYPASSNRO``` to skip it
+
+If you configured the pfSesne firewall right, you should instantly be given an IP configuration on LAN-INTERNAL from DHCP. Otherwise, you will need to configure it manually
+
+![image](https://github.com/user-attachments/assets/837099ee-9cc8-44e0-9ef8-1974be43d401)
