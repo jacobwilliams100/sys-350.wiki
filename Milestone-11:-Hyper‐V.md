@@ -108,6 +108,10 @@ Your Local Server page should look something like this now:
 
 ![image](https://github.com/user-attachments/assets/34db25aa-f3f6-4bf7-af2d-3b84c819cb60)
 
+At the end, it looked like this
+
+![image](https://github.com/user-attachments/assets/7428b0b3-401e-498f-9047-18a2f10d0049)
+
 # Installing Windows Admin Center - ‘WAC’
 
 (Also explored in [SEC-440 Lab - Windows Admin Center](https://github.com/jacobwilliams100/sec-440/wiki/Lab-%E2%80%90-Windows-Admin-Center))
@@ -279,3 +283,9 @@ If you configured the pfSesne firewall right, you should instantly be given an I
 ## Deliverable 3.  Provide a screenshot that shows connectivity from INTERNAL->WAN->GOOGLE Similar to the one below.
 
 ![image](https://github.com/user-attachments/assets/89c60702-3042-40b8-a4a5-81ddb039b7ba)
+
+## Reflection
+
+It was certainly interesting to explore yet another virtualization platform. This one was probably the easiest to set up. It seems relatively limited in customization compared to vCenter and OpenStack, but it handled Windows better than either (no surprise with it being a Microsoft product).
+
+I ran into a few issues, but overall this was fairly seamless. Initially, my Windows 11 VM would not install, which I found out was because I didn't have Virtual TPM Enabled. After installing Windows, it would not let me get to desktop without first setting up a network, which is what I was trying to troubleshoot. A quick google search helped me find the OOBE\BYPASSNRO command to bypass this screen. My last and most severe issue was getting my pfSense VM to communicate with WAN correctly. To fix it, I needed to disable "Allow Management operating system to share this network adapter" which was causing my host OS' connection to the WAN interfere with pfSense's connection to the WAN interface. After this, I reconfigured pfSense one more time and it was working properly.
