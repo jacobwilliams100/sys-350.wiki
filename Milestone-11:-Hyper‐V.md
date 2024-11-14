@@ -247,17 +247,17 @@ may take some time.
 
 Go ahead and **reboot** when finished
 
-Now we can configure it, should look like this
+Now we can configure it, assign interfaces from spreadsheet; configure DHCP on the LAN side if you like. config screen should look like this
 
 ![image](https://github.com/user-attachments/assets/02cf8371-d695-41cf-9e9b-835df608c968)
+
+EDIT: I decided to change the LAN subnet from 172.25.96.x to 10.0.17.x because I was having trouble with it and was trying to match my architecture from earlier labs.
 
 ```hn0``` should be WAN
 
 ```hn1``` should be LAN
 
 Use your network assignments from the spreadsheet
-
-![image](https://github.com/user-attachments/assets/b7a6568a-9c5b-4572-9f87-4797649fd4d0)
 
 ### Setting up WinDev2022Eval
 
