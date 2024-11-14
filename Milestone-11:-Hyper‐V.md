@@ -76,6 +76,11 @@ Open "Virtual Switch Manager" on the right pane
 
 ![{2FD38C73-33DD-4C6D-AD60-C78F70E2D5A7}](https://github.com/user-attachments/assets/777b9ffc-7f24-47b1-9e09-2d9a723c4fc2)
 
+EDIT: you must also uncheck "Allow Management operating system to share this network adapter
+
+![image](https://github.com/user-attachments/assets/05ea7203-2810-40bb-8edb-0747bf1a7d78)
+
+
 And create a new one (internal switch) called "LAN-INTERNAL"
 
 ![{DB78D319-182C-43CA-A5BD-697953116209}](https://github.com/user-attachments/assets/a539bbb7-f27f-4bc2-bc93-6ef03800afc4)
@@ -93,10 +98,6 @@ From here...
 * Enable Remote Desktop
 
 ![{1464AC2F-47DF-4D9A-B3B4-8ADA607D8C51}](https://github.com/user-attachments/assets/0b3096da-ea02-4d71-b830-57c294a081d7)
-
-* Change vEthernet (Hyper-V WAN)'s IP to static ```192.168.3.29``` (your pf-350x eth0 address)
-
-![{0F2C755A-01AE-470F-9EF0-D6DE446AB838}](https://github.com/user-attachments/assets/b4dd9981-7650-47de-9559-664e21932416)
 
 Change nat's IP to static ```172.25.96.1```
 
