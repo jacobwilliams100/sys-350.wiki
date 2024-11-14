@@ -211,3 +211,39 @@ Give it 4GB RAM
 Only connect it to LAN-INTERNAL
 
 ![image](https://github.com/user-attachments/assets/a2cc7bd5-45c7-4c61-a262-558e479c19e9)
+
+~80 GB should be fine
+
+![image](https://github.com/user-attachments/assets/80b58232-8b22-4293-9964-89b4bbf063df)
+
+Boot from the Windows from earlier
+
+![image](https://github.com/user-attachments/assets/e196b507-ca27-4e45-9c77-afbc737ec707)
+
+Should be ready to go
+
+![image](https://github.com/user-attachments/assets/97edcaf4-5bbe-496f-84de-990386d54939)
+
+### Setting up PfSense
+
+Go ahead and power on fw-super-## in WAC
+
+Then connect to it
+
+![image](https://github.com/user-attachments/assets/9221e5be-516d-415b-9422-f645c7413cee)
+
+Go through the pfsense setup. Defaults are fine
+
+![image](https://github.com/user-attachments/assets/14dee83d-dca4-4d0a-a66c-671f44e7e9d5)
+
+may take some time.
+
+Go ahead and **reboot** when finished
+
+Now we can configure it
+
+```hn0``` should be WAN and ```hn1``` should be LAN
+
+![image](https://github.com/user-attachments/assets/b7a6568a-9c5b-4572-9f87-4797649fd4d0)
+
+
