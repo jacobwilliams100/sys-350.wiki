@@ -220,9 +220,15 @@ Boot from the Windows from earlier
 
 ![image](https://github.com/user-attachments/assets/e196b507-ca27-4e45-9c77-afbc737ec707)
 
-Should be ready to go
+Configure 2 or more VCPUs
 
-![image](https://github.com/user-attachments/assets/97edcaf4-5bbe-496f-84de-990386d54939)
+![image](https://github.com/user-attachments/assets/2dbfc0f8-3356-44ec-9069-e6a905d97fe6)
+
+Disable Secure Boot, Enable Virtual TPM
+
+![image](https://github.com/user-attachments/assets/82d3e60a-11a4-4a11-b423-63dd8882f9bd)
+
+Should be ready to go
 
 ### Setting up PfSense
 
@@ -240,10 +246,28 @@ may take some time.
 
 Go ahead and **reboot** when finished
 
-Now we can configure it
+Now we can configure it, should look like this
 
-```hn0``` should be WAN and ```hn1``` should be LAN
+![image](https://github.com/user-attachments/assets/02cf8371-d695-41cf-9e9b-835df608c968)
+
+```hn0``` should be WAN
+
+```hn1``` should be LAN
+
+Use your network assignments from the spreadsheet
 
 ![image](https://github.com/user-attachments/assets/b7a6568a-9c5b-4572-9f87-4797649fd4d0)
 
+### Setting up WinDev2022Eval
 
+Power up and connect to the VM, go through normal Windows installation process, defaults are fine, Pick "Pro" 
+
+![image](https://github.com/user-attachments/assets/089a34f8-de1e-4881-9133-86a5931a9fbd)
+
+![image](https://github.com/user-attachments/assets/b9e1bae6-cec6-4ac8-9fc7-a4a1a077afc8)
+
+Will take some time
+
+![image](https://github.com/user-attachments/assets/59da71b3-7d8b-46e6-8b3a-bf4427f86651)
+
+Once you get in, if it tells you to connect to a network, open a command prompt with Shift+F10 and enter the command ```OOBE\BYPASSNRO``` to skip it
