@@ -276,6 +276,8 @@ Will take some time
 
 Once you get in, if it tells you to connect to a network, open a command prompt with Shift+F10 and enter the command ```OOBE\BYPASSNRO``` to skip it
 
+https://www.reddit.com/r/Windows11/comments/updn79/apparently_theres_no_way_to_setup_a_new_windows/
+
 If you configured the pfSesne firewall right, you should instantly be given an IP configuration on LAN-INTERNAL from DHCP. Otherwise, you will need to configure it manually
 
 ![image](https://github.com/user-attachments/assets/837099ee-9cc8-44e0-9ef8-1974be43d401)
@@ -286,6 +288,6 @@ If you configured the pfSesne firewall right, you should instantly be given an I
 
 ## Reflection
 
-It was certainly interesting to explore yet another virtualization platform. This one was probably the easiest to set up. It seems relatively limited in customization compared to vCenter and OpenStack, but it handled Windows better than either (no surprise with it being a Microsoft product).
+It was certainly interesting to explore yet another virtualization platform. This one was probably the easiest to set up. The stability and end-user experience on Windows was better than VCenter and OpenStack (no surprise with it being a Microsoft product). It handled Linux (pfsense) without any major issues too. Generally, I prefer open-source software, but I was actually very impressed by how well it worked "out-of-the-box" and how intuitive it was to use (aside from networking, which I will get to later). I think sometimes Linux/Open-Source fans don't realize that, from most organizations' standpoint, it is very important that software is intuitive and works reliably without extensive configuration.
 
-I ran into a few issues, but overall this was fairly seamless. Initially, my Windows 11 VM would not install, which I found out was because I didn't have Virtual TPM Enabled. After installing Windows, it would not let me get to desktop without first setting up a network, which is what I was trying to troubleshoot. A quick google search helped me find the OOBE\BYPASSNRO command to bypass this screen. My last and most severe issue was getting my pfSense VM to communicate with WAN correctly. To fix it, I needed to disable "Allow Management operating system to share this network adapter" which was causing my host OS' connection to the WAN interfere with pfSense's connection to the WAN interface. After this, I reconfigured pfSense one more time and it was working properly.
+I ran into a few issues though. Initially, my Windows 11 VM would not install, which I found out was because I didn't have Virtual TPM Enabled (a requirement for Windows 11 installation). After installing Windows, it would not let me get to desktop without first setting up a network, which is what I was trying to troubleshoot. A quick google search helped me find the OOBE\BYPASSNRO command to bypass this screen. My last and most severe issue was getting my pfSense VM to communicate with WAN correctly. To fix it, I needed to disable "Allow Management operating system to share this network adapter" which was causing my host OS' connection to the WAN interfere with pfSense's connection to the WAN interface. After this one the two instances of "Hyper-V WAN" on my ESXi host dissapeared, then I reconfigured pfSense one more time and it was working properly. I think that network configuration could be a bit more intuitive on Hyper-V.
