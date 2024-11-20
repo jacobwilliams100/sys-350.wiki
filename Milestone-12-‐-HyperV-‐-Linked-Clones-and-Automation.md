@@ -1,1 +1,45 @@
-i am working on this
+# Parent Disk
+
+Start by downloading ```ubuntu-24.04.1-desktop-amd64.iso``` from ```192.168.3.185/files/```
+
+![{411871B7-A7A1-4195-9034-042F699AB8DF}](https://github.com/user-attachments/assets/bdd6e484-6b09-4ffd-ae4e-626899661df2)
+
+Now in **Hyper-V Manager,** create a **New Virtual Machine**
+
+Name it "Ubuntu24-base"
+
+![{9904112C-60B7-4666-AEAE-E40B6A8B16A3}](https://github.com/user-attachments/assets/985b3322-d064-4838-b584-30c66af12b81)
+
+Pick "Generation 2"
+
+![{C2C02888-629B-4A06-9293-444F0DA75962}](https://github.com/user-attachments/assets/2ef5c95f-8b29-40ec-bec3-6b0d0956883f)
+
+Bump it up to 4GB RAM
+
+![{2D65077C-93B9-413B-940A-FF9C468C43F6}](https://github.com/user-attachments/assets/f152daa2-cd74-494b-b3f7-37a6a250841e)
+
+Put it on ```HYPER-V WAN```
+
+![{9127EC04-8A5C-4DA9-A78C-AE87FBB9D763}](https://github.com/user-attachments/assets/a6cdbd56-57af-49a2-9320-61497a94b6d3)
+
+20GB is enough storage
+
+![{0EAC5D23-FDA1-4943-B0CE-F3598230F689}](https://github.com/user-attachments/assets/f6accf2c-33cc-494e-a0f8-8c5ca670d286)
+
+Make sure to set the the installer to the iso we downloaded a second ago
+
+![{37DCABDF-F099-4640-8C92-790F715B1A7B}](https://github.com/user-attachments/assets/948c4c4d-fc05-4cc3-8fe8-8d6a6c2343ed)
+
+Then in settings, make sure to disable Secure Boot, and Add another vCPU while you're at it
+
+![{5AE03EFD-74C5-4D8A-A9AB-AA17832A71ED}](https://github.com/user-attachments/assets/ee368fb6-8aae-4fce-9491-8e41743cbbba)
+
+Turn on, and go ahead with the initial setup
+
+![{26EC16C4-0CFF-4CC8-82E2-CDAC8399EDD4}](https://github.com/user-attachments/assets/7dc870fb-5443-4e09-b236-8ebb300930a9)
+
+![{9020AA07-228D-4363-9D7C-200374029EEE}](https://github.com/user-attachments/assets/c467f0bc-18e9-4a89-9a09-a631cc57ccc7)
+
+When it wraps up, go ahead and restart
+
+![{DA0EEB87-9CF1-4478-BF15-AB3401CFA931}](https://github.com/user-attachments/assets/efb7b899-39d7-4a9b-8e04-e4cbff4cf426)
