@@ -116,3 +116,4 @@ Now we will create a new VM with the same specs as Ubuntu24-base, but using **so
 
 ![image](https://github.com/user-attachments/assets/f1962530-2616-47d0-ae95-488204ba73e9)
 
+![image](https://github.com/user-attachments/assets/312877aa-4803-4e20-89d1-ba30f941a81c)
