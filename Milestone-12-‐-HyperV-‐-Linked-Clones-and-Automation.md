@@ -184,3 +184,78 @@ I have decided to create a **Manjaro** VM
 Prepping install for Hyper-V
 
 ![image](https://github.com/user-attachments/assets/fd3b5cb8-3821-46a5-8867-3cfdc6a87453)
+
+Once this is done, shut down.
+
+With the assistance of ChatGPT, I automated the process of creating a **Linked Clone** of **Manjaro-base.vhdx** called **sonofmanjaro.vhdx** using the Powershell script **LinkedClone.ps1**
+
+https://github.com/jacobwilliams100/sys-350/blob/main/LinkedClone.ps1
+
+```
+# Drafted using ChatGPT
+
+# Asks user to specify parent filepath and child filepath,
+# Sets parent filepath to "read only"
+# Creates a linked clone at the child filepath using the parent filepath as parent
+# Then creates a new VM using the child filepath as storage, effectively creating a cloned VM
+
+# Getting information from user
+$ParentPath = Read-Host "Enter the full path to the parent .vhdx file"
+$ChildPath = Read-Host "Enter the full path to the child .vhdx file"
+$VMName = Read-Host "Enter the name for the cloned VM"
+
+# Check if ParentPath exists
+if (-Not (Test-Path -Path $ParentPath)) {
+	Write-Error "Parent VHDX file not found at $ParentPath"
+	exit
+}
+
+# Set parent disk to read-only if it isn't yet
+try {
+	$ParentFile = Get-Item -Path $ParentPath
+	Set-ItemProperty -Path $ParentFile.FullName -Name IsReadOnly -Value $true
+	Write-Host "Parent VHDX file has been set to read-only."
+} catch {
+	Write-Error: "Failed to set the parent VHDX file to read only: $_"
+	exit
+}
+
+# create a differencing disk (linked clone)
+try {
+	New-VHD -Path $ChildPath -ParentPath $ParentPath -Differencing
+	Write-Host "Linked clone created successfully at $ChildPath"
+} catch {
+	Write-Error "Failed to create linked clone: $_"
+}
+
+# create a new VM using new differencing disk
+try {
+	# 4GB RAM, 2VCPU, Gen 2, Secure Boot Off, Hyper-V WAN Network, linked clone as storage
+	$VM = New-VM -Name $VMName -MemoryStartupBytes 4GB -Generation 2 
+	Add-VMHardDiskDrive -VMName $VMName -Path $ChildPath
+	Set-VMProcessor -VMName $VMName -Count 2
+	Set-VMFirmware -VMName $VMName -EnableSecureBoot Off
+	Add-VMNetworkAdapter -VMName $VMName -SwitchName "Hyper-V WAN"
+	Write-Host "Virtual Machine '$VMName' created using '$ChildPath' as storage."
+} catch {
+	Write-Error "Failed to create or configure the VM: $_"
+}
+```
+
+![image](https://github.com/user-attachments/assets/1057c005-21d2-4602-be92-3f066e53dbc5)
+
+It sets the **Parent Disk** to **Read-Only**
+
+![image](https://github.com/user-attachments/assets/6f464daf-2fea-41a8-bb0d-cc87b597b74c)
+
+It creates a **Linked Clone** of the **Parent Disk** (notice the small file size)
+
+![image](https://github.com/user-attachments/assets/cb7d9fcf-5307-48c2-bc45-d17517beb622)
+
+And it creates a VM, with the correct specs, and using **sonofmanjaro.vhdx** as storage. So when it is turned on and accessed, it will appear identical to **Manjaro-base** which is the VHDX it was linked from.
+
+![image](https://github.com/user-attachments/assets/673e3f6b-441a-4b5d-9d7a-2ce40ae9d80a)
+
+# Reflection
+
+I really enjoyed this lab. It was a bit more difficult than I expected, but still much easier than the PyVmomi labs for VMWare. One of the nice things about Windows is the software integration; Powershell communicates with Hyper-V seamlessly without having to import a bunch of Python dependencies. The hardest part was looking up which commands to use, which was not even that hard. The script processing was very responsive and gave quite useful feedback when something failed. I was also a bit suprised by how well Hyper-V handled a non-Debian Linux distribution like Majaro. I didn't run into any serious issues with installing or running it. After doing these labs, I'm suprised Hyper-V isn't actually more popular, as it "just works" (and a lot better than my experience with VMWare for sure). I suspect it might not scale as well as VMWare or may not work as well for larger, distributed virtualization applications. For example, I did not notice any way to manage multiple bare-metal servers like you can with hosts on VCenter.
