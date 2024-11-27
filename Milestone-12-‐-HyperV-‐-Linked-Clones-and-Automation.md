@@ -76,7 +76,7 @@ Try taking a snapshot
 
 ![image](https://github.com/user-attachments/assets/6802d9e1-6a8a-433f-8d9a-13d8ecf0bae5)
 
-## Deliverable 1.  Hunt down the VHD file associated with your Ubuntu Base Image and give that file read only permissions. Provide a screenshot similar to the one below.
+## Deliverable 1.  Hunt down the VHD file associated with your Ubuntu Base Image and give that file read only permissions. Provide a screenshot.
 
 In my case, **Ubuntu24-base.vhdx** was located at **C:\Users\Public\Documents\Hyper-V\Virtual hard disks**
 
@@ -117,3 +117,70 @@ Now we will create a new VM with the same specs as Ubuntu24-base, but using **so
 ![image](https://github.com/user-attachments/assets/f1962530-2616-47d0-ae95-488204ba73e9)
 
 ![image](https://github.com/user-attachments/assets/312877aa-4803-4e20-89d1-ba30f941a81c)
+
+You should now be able to boot into sonofubuntu, and log in with the same credentials as the base image. It has the same software we installed earlier.
+
+![image](https://github.com/user-attachments/assets/fed16709-7bf3-42ed-822b-761ec85a39ec)
+
+Go ahead and make a very simple change, like drawing a picture and saving it to desktop
+
+![image](https://github.com/user-attachments/assets/92652ed9-a470-45ab-b1d1-c94cca067b24)
+
+## Deliverable 2. Provide a screenshot that shows ‘sonofubuntu’ running as well as the very tiny difference in disk attributes.
+
+![image](https://github.com/user-attachments/assets/0ae12580-7b5d-45e3-8930-6c2c2e3e7abc)
+
+# Automation
+
+We will be automating Hyper-V with **Powershell**
+
+## Deliverable 3.  stop sonofubuntu
+
+```Stop-VM -Name "sonofubuntu" -Force```
+
+![image](https://github.com/user-attachments/assets/02c66fb5-8b75-4c84-802f-8623cf99e981)
+
+![image](https://github.com/user-attachments/assets/dab8a140-9309-4221-b818-252613381919)
+
+## Deliverable 4. take a checkpoint of sonofubuntu called snapshot1
+
+```Checkpoint-VM -Name "sonofubuntu" -SnapshotName "snapshot1"```
+
+![image](https://github.com/user-attachments/assets/4003ed98-6a05-472a-a325-87d37374e5d8)
+
+![image](https://github.com/user-attachments/assets/73356fa7-d1e0-489d-930c-7a0a6744857c)
+
+## Deliverable 5.  start sonofubuntu
+
+```Start-VM -Name "sonofubuntu"```
+
+![image](https://github.com/user-attachments/assets/0facfda6-125c-4c41-81a7-90df1e8bdd47)
+
+## Deliverable 6.  switch sonofubuntu to another network
+
+**sonofubuntu** must be off first.
+
+To move **sonofubuntu** to **LAN-INTERNAL**:
+
+```Set-VMNetworkAdapter -VMName "sonofubuntu" -Name "Network Adapter" -SwitchName "LAN-INTERNAL"```
+
+Then use ```Get-VMNetworkAdapter -VMName "sonofubuntu"``` to see if it changed
+
+![image](https://github.com/user-attachments/assets/da28bee4-6d58-49e5-96f1-2efd9bbfb166)
+
+As we can see in the Settings, **sonofubuntu** is now on **LAN-INTERNAL**
+
+![image](https://github.com/user-attachments/assets/b3568953-5511-436a-ac67-4a6d31a7681b)
+
+## Deliverable 7.  Create a new Base VM using an OS that is not Ubuntu.
+Research & write a script to automate the creation of a Linked Clone of your new OS base image using Powershell. Provide a screenshot of your successful script/command(s) and a screenshot of your running OS and the virtual properties of your child disk.
+
+I have decided to create a **Manjaro** VM
+
+![image](https://github.com/user-attachments/assets/0bc8512f-6e3a-42e4-9f44-0327379cf6a8)
+
+![image](https://github.com/user-attachments/assets/914c91b6-f98e-46da-a5ef-54496e895572)
+
+Prepping install for Hyper-V
+
+![image](https://github.com/user-attachments/assets/fd3b5cb8-3821-46a5-8867-3cfdc6a87453)
