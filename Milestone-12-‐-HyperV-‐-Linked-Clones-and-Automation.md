@@ -112,4 +112,7 @@ It should look like this.
 
 Now we will create a new VM with the same specs as Ubuntu24-base, but using **sonofubuntu.vhdx** as its storage
 
+![image](https://github.com/user-attachments/assets/106fd128-82ef-4264-957a-ed0f6bbef3b4)
+
+![image](https://github.com/user-attachments/assets/f1962530-2616-47d0-ae95-488204ba73e9)
 
