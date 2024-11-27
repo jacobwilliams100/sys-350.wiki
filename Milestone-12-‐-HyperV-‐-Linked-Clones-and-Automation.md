@@ -102,3 +102,14 @@ Name it "sonofubuntu", default location is fine
 
 ![image](https://github.com/user-attachments/assets/8b9b0740-3cdb-487e-9999-95e8fcf07432)
 
+And select **Ubuntu24-base.vhdx** as the **Parent Disk**
+
+![image](https://github.com/user-attachments/assets/166e6d6d-f09e-4c44-aff9-b13bd34d526c)
+
+It should look like this.
+
+![image](https://github.com/user-attachments/assets/62015250-a25c-4c5b-a2c7-5eb8662f9d4b)
+
+Now we will create a new VM with the same specs as Ubuntu24-base, but using **sonofubuntu.vhdx** as its storage
+
+
