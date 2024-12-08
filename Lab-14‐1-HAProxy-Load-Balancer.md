@@ -182,4 +182,28 @@ You should now be able to navigate to the servers individually (by putting :8008
 
 ## 2. Update the HTTP Checks to look for specific URL 
 
-Edit haproxy.cfg again, and
+Edit haproxy.cfg again, and add this line:
+
+![image](https://github.com/user-attachments/assets/533cfeb4-2498-4282-ba9b-9aaec5086c4f)
+
+save and quit, restart haproxy
+
+start logging again with ```tail -f /var/log/haproxy.log```
+
+and then on Server 1, rename ```index.html``` to ```index1.html```
+
+![image](https://github.com/user-attachments/assets/6124b2de-25b2-4ea1-99db-08ffcea07d2e)
+
+The log on HAProxy will show a "server1 is DOWN" error, stating a Layer7 error
+
+![image](https://github.com/user-attachments/assets/b35de125-9456-4ddc-8e84-56b8c1e84868)
+
+Back on Server 1, rename ```index1.html``` back to ```index.html```
+
+![image](https://github.com/user-attachments/assets/a401ccfa-002d-4423-a3ec-8df182f1032d)
+
+Go back to HAProxy, and wait a few minutes. You should get a new "server1 is UP" log, stating the Layer7 check passed
+
+## Submit: Screenshot of logfile showing Layer 7 Down/Up messages
+
+![image](https://github.com/user-attachments/assets/a203bf08-1f63-43da-a91c-d85ad9b38a7f)
