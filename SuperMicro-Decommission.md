@@ -2,9 +2,13 @@
 
 Creating GParted USB using Rufus
 
+![PXL_20241211_145033268](https://github.com/user-attachments/assets/b8b92057-8812-4343-8f85-452e2be5d5ae)
+
 ![{97280A6A-84D5-4182-8EF2-B422ED8F8480}](https://github.com/user-attachments/assets/0b415ffd-2085-45b4-8d32-1a02f7ead202)
 
 Plug it in
+
+![PXL_20241211_145850673](https://github.com/user-attachments/assets/a0c96522-f158-4b4a-b7bf-e177e6f2b0d2)
 
 Log into SuperMicro, restart it
 
