@@ -68,4 +68,4 @@ After this, you may restart the SuperMicro, but don't forget to remove the USB. 
 
 ## Reflection
 
-This lab was very simple and straightforward, just wiping everything and preparing the server to be used by the next class. I enjoyed this class a lot, learning about some different virtualization platforms. I am looking forward to applying what I have learned to my homelab environment, which currently only uses physical computers.
+This lab was very simple and straightforward, just wiping everything and preparing the server to be used by the next class. I had never actually used the standalone version of GParted before, so that experience was interesting and valuable. A long time ago, my father and I would use something called MiniTool to delete partitions and clear data on old computers. I enjoyed this class a lot, learning about some different virtualization platforms. I am looking forward to applying what I have learned to my homelab environment, which currently only uses physical computers.
