@@ -10,11 +10,19 @@ Log into SuperMicro, restart it
 
 ![{3A0C2985-A787-4496-93D6-36CA864A3DD0}](https://github.com/user-attachments/assets/9c72ab75-27bd-4918-bb3e-1de4bf7bd560)
 
+When you get to this screen, mash F11
+
 ![{988D55C4-8CDF-4739-B7E8-A9130552B8E3}](https://github.com/user-attachments/assets/d3bfad7f-68e4-4568-bc3b-2129c62e2409)
+
+At the boot menu, select the UEFI USB
 
 ![{81743C70-1A76-45FF-847E-BF4DA9F5E40F}](https://github.com/user-attachments/assets/04b72064-2c8e-466e-b06e-4c92d8097ade)
 
+At the GNU GRUB screen, select the default option - **GParted Live (Default Settings)**
+
 ![{78448F1C-8C8E-4390-BD41-13B88C9C263C}](https://github.com/user-attachments/assets/d63ef979-9e17-495b-9d9a-28b64b9cf3f2)
+
+Select default - **Don't touch keymap**
 
 ![{CF2DD8B1-D157-4471-A0EB-3490DD7494FF}](https://github.com/user-attachments/assets/34cf1034-0b22-4af0-9465-9eab449fbc1c)
 
