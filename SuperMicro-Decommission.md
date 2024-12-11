@@ -65,3 +65,7 @@ After this, you may restart the SuperMicro, but don't forget to remove the USB. 
 ![image](https://github.com/user-attachments/assets/df34edbc-18cd-4807-9e9d-e5ba87e07f49)
 
 (I only have 1 drive)
+
+## Reflection
+
+This lab was very simple and straightforward, just wiping everything and preparing the server to be used by the next class. I enjoyed this class a lot, learning about some different virtualization platforms. I am looking forward to applying what I have learned to my homelab environment, which currently only uses physical computers.
